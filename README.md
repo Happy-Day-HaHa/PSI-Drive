@@ -32,6 +32,8 @@ chflags nohidden .venv/lib/python3.13/site-packages/*.pth
 
 ## 합성 세션 생성
 
+실제 주행 자료는 [comma2k19 부분 샘플](data/real-driving/comma2k19-sample/README.md)에 별도로 확보했습니다. 1분 전방 영상과 CAN 기반 가속 페달 기록, 원본 출처 및 라이선스를 포함합니다. [시연 데이터 필수 조건](docs/REAL_DATA_REQUIREMENTS.md)인 동기화 가능한 페달 영상이 없어 전체 시연 데이터 확보는 미완료이며, 아직 웹 화면에는 연결하지 않았습니다.
+
 ```bash
 .venv/bin/python -m psi_synth --scenario pedestrian --seed 1 --out out/
 ```

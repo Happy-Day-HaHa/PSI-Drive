@@ -1,0 +1,44 @@
+{
+  "frame_count": 1200,
+  "car_state_rows": 6000,
+  "video_origin_device_ts_us": 46408547498,
+  "frame_span_us": 59949160,
+  "frame_interval_us_min_max": [
+    48712,
+    51276
+  ],
+  "mp4_nominal_fps": 20,
+  "mp4_vs_recorded_frame_time_max_error_us": 1244,
+  "car_state_relative_range_us": [
+    35565,
+    60024068
+  ],
+  "car_state_interval_us_min_max": [
+    3386,
+    23041
+  ],
+  "gas_min_max": [
+    0.0,
+    0.38999998569488525
+  ],
+  "gas_pressed_rows": 878,
+  "brake_pressed_rows": 0,
+  "speed_mps_min_max": [
+    7.900958061218262,
+    19.847944259643555
+  ],
+  "gas_pressed_transitions": [
+    {
+      "relative_ts_us": 8818480,
+      "value": 0
+    }
+  ],
+  "cruise_enabled_transitions": [
+    {
+      "relative_ts_us": 9073621,
+      "value": 1
+    }
+  ],
+  "openpilot_enabled_rows": 5097,
+  "raw_frame_eof_vs_pose_max_difference_us": 8000
+}

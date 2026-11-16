@@ -1,0 +1,42 @@
+{
+  "sample_id": "comma2k19-example1-rav4-segment40",
+  "acquired_date": "2026-11-16",
+  "acquired_timezone": "Asia/Seoul",
+  "provider": "comma.ai",
+  "source_repository": "https://github.com/commaai/comma2k19",
+  "source_revision": "4c7f1a6e1957745beadc1def0e7225f559b09a2a",
+  "source_path": "Example_1/b0c9d2329ad1606b|2018-08-02--08-34-47/40",
+  "source_file_manifest": "source/files.json",
+  "license_files": [
+    "source/LICENSE",
+    "source/cereal/LICENSE"
+  ],
+  "real_world_recording": true,
+  "synthetic_values_added": false,
+  "application_integration_performed": false,
+  "pedal_modality": "recorded CAN-derived carState; no foot camera or pressure sensors",
+  "recommended_demo_interval_us": [
+    0,
+    9000000
+  ],
+  "has_brake_press_event": false,
+  "human_only_entire_clip": false,
+  "derived_files": {
+    "front.mp4": "HEVC source transcoded to H.264, original frame order, 20 fps, no audio",
+    "front_frames.csv": "provider frame_times rounded to integer microseconds; original and MP4 time axes",
+    "vehicle_state.csv": "all recorded carState events, no interpolation",
+    "controls_state.csv": "all recorded controlsState.enabled events",
+    "validation.json": "statistics computed by scripts/extract_real_driving_sample.py"
+  },
+  "tools": {
+    "numpy": "2.5.5",
+    "pycapnp": "2.2.4"
+  },
+  "ffmpeg_version": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "qualification": "partial_candidate",
+  "meets_full_demo_requirements": false,
+  "missing_required_modalities": [
+    "synchronized footwell/pedal video"
+  ],
+  "requirements_document": "../../../docs/REAL_DATA_REQUIREMENTS.md"
+}
