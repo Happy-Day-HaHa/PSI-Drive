@@ -1,0 +1,96 @@
+# PSI Vision 페달 영상 분석 설정 v1
+# 스마트폰으로 촬영한 운전석 하단 영상에서 발을 추적하고 페달 영역 진입·이탈을 계산한다.
+# 모든 분석 결과에는 이 파일의 version을 함께 저장한다.
+# "실험값" 주석이 붙은 값은 근거 데이터가 없는 초기값이다. 실제 촬영 데이터로 재보정해야 한다.
+version: vision-v1
+
+upload:
+  max_upload_mb: 500
+  min_duration_s: 1.0
+  max_duration_s: 300 # 블랙박스 1~3분 단위 파일을 그대로 올릴 수 있게
+  min_short_side_px: 240
+  allowed_extensions: [mp4, mov, m4v, webm]
+
+normalize:
+  # 브라우저 재생과 분석이 같은 파일·같은 프레임 시각을 쓰도록 H.264 사본을 만든다.
+  max_long_side_px: 1280
+  crf: 23
+  gop_frames: 15 # 프레임 단위 탐색이 빠르도록 키프레임을 촘촘히 둔다
+  strip_audio: true # 차 안 대화가 저장되지 않도록 음성을 제거한다
+  keep_original: false # 사본 생성 후 원본 업로드 파일을 지운다
+
+tracking:
+  method: ncc_template # 수동 지정한 발 박스를 템플릿으로 정규화 상호상관 추적
+  stabilize: true # 주행 중 카메라 진동을 위상 상관으로 추정해 페달 영역 비교 전에 뺀다
+  analysis_long_side_px: 640
+  max_analysis_fps: 60
+  search_margin_ratio: 0.6 # 박스 크기 대비 탐색 여유
+  scales: [0.94, 1.0, 1.06]
+  min_scale: 0.7
+  max_scale: 1.45
+  min_confidence: 0.55 # 이 미만이면 해당 프레임은 추적 실패 (실험값)
+  reacquire_confidence: 0.65 # 놓친 뒤 다시 잡을 때 더 엄격하게 (실험값)
+  rotation_step_deg: 5 # 발뒤꿈치 축 회전 대응
+  max_rotation_deg: 35
+  template_update_min_confidence: 0.8
+  template_update_rate: 0.15
+  min_template_std: 8.0 # 지정한 발 영역이 너무 균일하면 추적 불가로 판단
+  min_box_px: 12
+
+zones:
+  # coverage = 페달 영역 중 발 박스와 겹치는 면적 비율
+  enter_coverage: 0.35 # 실험값
+  exit_coverage: 0.2 # 히스테리시스 (실험값)
+  ambiguity_ratio: 1.5 # 두 페달이 모두 겹칠 때 한쪽이 이 배수 이상 커야 그 페달로 판정
+  min_dwell_ms: 100 # 이보다 짧은 페달 상태는 깜빡임으로 보고 앞 상태에 합친다
+
+events:
+  rapid_alternation_window_ms: 2000 # 이 시간 안에 전환이 3회 이상이면 반복 이동 패턴
+  rapid_alternation_min_transitions: 3
+
+motion:
+  smoothing_frames: 3
+  rest_radius: 0.05 # 페달 간 거리 대비. 정지 위치에서 이만큼 벗어나면 이동 시작, 들어오면 도착 (실험값)
+  rest_radius_min_px: 3.0 # 추적 좌표 떨림·진동 보정 오차보다 크게
+  onset_floor_px: 1.0 # 역추적 하한. 정지 위치와 이보다 가까우면 정지로 본다
+  reversal_deadband: 0.08 # 페달 간 거리 대비. 이 이상 되돌아가야 방향 전환으로 센다
+  sudden_change_accel: 150.0 # 페달 간 거리/s². 정상 전환(300ms에 1페달 간격 ≈ 55)보다 훨씬 빠른 움직임만 급격한 변화로 본다 (실험값)
+
+experiment:
+  min_visit_ms: 250 # 이보다 짧게 머문 페달은 의도한 방문으로 보지 않는다
+  default_repetitions: 5
+
+experiment_scoring:
+  label: 페달 조작 수행 점수
+  weights:
+    target_accuracy: 40
+    transition_time: 25
+    movement_efficiency: 20
+    consistency: 15
+  curves: # [입력값, 점수] 구간 선형. 모두 실험값이며 실제 데이터로 재보정한다
+    transition_time_ms: [[300, 100], [900, 0]]
+    path_efficiency: [[0.5, 0], [0.9, 100]]
+    transition_cv: [[0.1, 100], [0.5, 0]]
+  reversal_penalty: 10 # 방향 전환 1회당 감점 (이동 효율 항목)
+  min_valid_transitions: 3
+  min_tracking_coverage: 0.8
+
+driving_scoring:
+  # 페달 블랙박스 주행 영상용. 영상에서 잰 발 움직임만으로 계산하며 실제 페달 입력·안전성은 반영하지 않는다.
+  label: 영상 기반 페달 조작 점수
+  weights:
+    transition_time: 35
+    movement_efficiency: 25
+    consistency: 20
+    unnecessary_movement: 20
+  curves: # 실험값. 실제 블랙박스 데이터로 재보정한다
+    transition_time_ms: [[300, 100], [900, 0]]
+    path_efficiency: [[0.5, 0], [0.9, 100]]
+    transition_cv: [[0.1, 100], [0.5, 0]]
+  reversal_penalty: 10
+  return_penalty: 15 # 페달을 떠났다가 같은 페달로 되돌아온 동작
+  ambiguous_penalty: 20 # 발이 두 페달을 동시에 덮은 구간 (중첩 의심)
+  rapid_alternation_penalty: 15
+  min_valid_transitions: 3
+  min_consistency_samples: 2
+  min_tracking_coverage: 0.8

@@ -1,4 +1,5 @@
 -e packages/signal[video]
+-e packages/vision
 -e tools/synth
 -e apps/api
 -e workers
