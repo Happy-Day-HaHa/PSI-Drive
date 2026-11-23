@@ -356,27 +356,31 @@ def test_event_detail_connects_front_object_detection_to_pedal_reaction():
     assert "페달 움직임" in workspace
 
 
-def test_video_analysis_page_shows_upload_to_result_workflow():
-    components = ROOT / "apps" / "web" / "src" / "components"
-    page = (components / "VideoAnalysisPage.tsx").read_text(encoding="utf-8")
-    shell = (components / "AppShell.tsx").read_text(encoding="utf-8")
-    dashboard = (components / "Dashboard.tsx").read_text(encoding="utf-8")
-    route = ROOT / "apps" / "web" / "src" / "app" / "analysis" / "page.tsx"
+def test_pedal_video_analysis_uses_real_server_results():
+    """페달 영상 분석 화면은 서버 분석 결과만 보여 주고, 가짜 진행률·시연 결과를 만들지 않는다."""
+    web = ROOT / "apps" / "web" / "src"
+    vision = web / "components" / "vision"
+    shell = (web / "components" / "AppShell.tsx").read_text(encoding="utf-8")
+    dashboard = (web / "components" / "Dashboard.tsx").read_text(encoding="utf-8")
+    pages = {name: (vision / f"{name}.tsx").read_text(encoding="utf-8") for name in ("CameraPage", "VisionPage", "VisionPlayer", "AnalysisPage", "ScorePage", "VisionShell", "RegionCalibrator")}
+    api = (web / "lib" / "vision" / "api.ts").read_text(encoding="utf-8")
 
-    assert route.exists()
-    assert "전방 블랙박스" in page
-    assert "페달 블랙박스" in page
-    assert "가져온 영상 분석 시작" in page
-    assert "두 영상 시간 동기화" in page
-    assert "전방 객체 탐지·추적" in page
-    assert "발·페달 움직임 추출" in page
-    assert "분석이 완료됐어요" in page
-    assert "데모 영상으로 체험" in page
-    assert "서버로 전송되지 않습니다" in page
-    assert "현재 MVP" in page
-    assert "촬영 후 파일 분석" in page
-    assert "향후 개발" in page
-    assert "카메라 자동 연동" in page
-    assert "하드웨어 개발이 필요" in page
-    assert 'href: "/analysis"' in shell
-    assert 'href="/analysis"' in dashboard
+    for route in ("camera", "vision", "foot-analysis", "pedal-score"):
+        assert (web / "app" / route / "page.tsx").exists(), route
+    assert not (web / "components" / "VideoAnalysisPage.tsx").exists()
+    assert 'href: "/camera"' in shell and 'href="/camera"' in dashboard
+    assert "router.replace(\"/camera\")" in (vision / "AnalysisRedirect.tsx").read_text(encoding="utf-8")
+
+    # 시간 흐름으로 꾸민 진행률·시연 데이터 금지
+    for name, text in pages.items():
+        assert "setInterval" not in text, name
+        assert "pedalSamples" not in text and "sample-data" not in text, name
+    assert "xhr.upload.onprogress" in api and "/api/vision/sessions" in api
+    assert "requestVideoFrameCallback" in pages["VisionPlayer"]
+    assert "추적 실패 · 판별 불가" in pages["VisionPlayer"]
+    assert "분석 서버에 연결할 수 없습니다" in pages["VisionShell"]
+    assert "분석 기록 없음" in pages["VisionShell"]
+    assert "실제 페달 입력(압력)을 측정한 값이 아닙니다" in pages["VisionShell"]
+    assert "운전 안전 점수나 사고 위험도가 아닙니다" in pages["ScorePage"]
+    assert "사전학습 AI 모델은 자동차 페달과 신발을 구분하도록 학습되지 않았기" in pages["RegionCalibrator"]
+    assert "capture=\"environment\"" in pages["CameraPage"] and "MediaRecorder" in (vision / "CameraRecorder.tsx").read_text(encoding="utf-8")

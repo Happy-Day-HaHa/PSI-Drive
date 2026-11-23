@@ -61,6 +61,17 @@ export const PauseIcon = (p: P) => (
     <path d="M8 5v14M16 5v14" strokeWidth="3" />
   </Icon>
 );
+export const PulseIcon = (p: P) => (
+  <Icon {...p}>
+    <path d="M3 12h4l2.5-6 5 12 2.5-6h4" />
+  </Icon>
+);
+export const TargetIcon = (p: P) => (
+  <Icon {...p}>
+    <circle cx="12" cy="12" r="8" />
+    <circle cx="12" cy="12" r="3.5" />
+  </Icon>
+);
 export const PinIcon = (p: P) => (
   <Icon {...p}>
     <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
