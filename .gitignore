@@ -11,6 +11,9 @@ build/
 # 합성 데이터 출력물
 out/
 
+# PSI Vision 업로드 영상·분석 결과 (개인 영상이므로 커밋 금지)
+data/
+
 # Node
 node_modules/
 .next/

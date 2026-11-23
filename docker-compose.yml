@@ -53,6 +53,8 @@ services:
       S3_ENDPOINT_URL: http://minio:9000
     ports:
       - "127.0.0.1:8000:8000"
+    volumes:
+      - vision_data:/data # PSI Vision 업로드 영상·분석 결과
     depends_on:
       postgres:
         condition: service_healthy
@@ -91,3 +93,4 @@ services:
 volumes:
   postgres_data:
   minio_data:
+  vision_data:
