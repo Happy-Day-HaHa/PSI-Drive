@@ -7,9 +7,10 @@
 | 경로 | 역할 | 상태 |
 |---|---|---|
 | `apps/web` | PSI Studio 프론트엔드 (Next.js, TypeScript, Tailwind) | 대시보드 화면 시안, 샘플 데이터 사용 |
-| `apps/api` | API (FastAPI) | `/health`만 있음 |
+| `apps/api` | API (FastAPI) | `/health`, PSI Vision `/api/vision/*` (업로드·분석·결과·삭제) |
 | `workers/` | 비동기 처리 워커 (Celery + Redis) | `psi.ping` 태스크만 있음 |
 | `packages/signal` | 신호 처리 라이브러리 `psi_signal` | Ingest 파서 구현 완료 |
+| `packages/vision` | 페달 영상 발 추적·전환 분석 `psi_vision` (OpenCV) | MVP 구현, [VISION_MVP.md](VISION_MVP.md) |
 | `tools/synth` | 합성 세션 생성기 `psi_synth` | 구현 완료 |
 | `config/` | 버전이 붙은 점수·검출 설정 | v1 |
 | `tests/` | Python 테스트 | Phase 1 기준 |

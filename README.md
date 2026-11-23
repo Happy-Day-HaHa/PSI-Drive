@@ -9,6 +9,7 @@
 - [x] 저장소 구조, Docker Compose, 설계 문서, 점수 설정 v1
 - [x] Phase 1: 합성 데이터 생성기 + 파서
 - [x] 화면 시안: 대시보드, 페달 습관, 주행 기록 돌아보기 (샘플·합성 데이터)
+- [x] PSI Vision MVP: 페달 영상 업로드 → 발 추적 → 페달 전환 시간·움직임 지표·점수 ([문서](docs/VISION_MVP.md))
 - [ ] Phase 2: 동기화 엔진
 - [ ] Phase 3~7: 이벤트 검출, 점수, 파이프라인, 세션 분석 화면, 멀티테넌시
 
@@ -69,6 +70,17 @@ npm run dev   # http://localhost:3000
 
 첫 화면은 데모 로그인 페이지이며, 미리 입력된 계정으로 로그인하면 /dashboard에서 운전 점수와 차량·기기 상태를 확인할 수 있습니다. 현재 로그인은 정적 화면 흐름을 검증하기 위한 데모이며 실제 인증 서버와는 아직 연결되지 않았습니다.
 
+## 페달 영상 분석 (PSI Vision)
+
+스마트폰·페달 블랙박스 영상을 올리면 발을 추적해 페달 전환을 계산합니다. 분석은 Python 서버에서 돌아가므로 웹과 함께 실행합니다.
+
+```bash
+PYTHONPATH=apps/api:packages/vision/src .venv/bin/uvicorn psi_api.main:app --port 8000
+cd apps/web && npm run dev   # http://localhost:3000/camera
+```
+
+구조, 측정 정의, 배포 방법, 검증 결과와 한계는 [docs/VISION_MVP.md](docs/VISION_MVP.md)에 있습니다.
+
 ## 배포
 
 `main`에 푸시하면 Cloudflare Pages가 자동으로 빌드해 https://psi-drive.pages.dev 에 배포합니다.
@@ -79,7 +91,7 @@ npm run dev   # http://localhost:3000
 | 빌드 명령 | `npm run build:pages` |
 | 출력 디렉터리 | `out` |
 
-정적 배포라 지금은 웹 화면만 올라갑니다. API와 워커는 별도 호스팅이 필요합니다.
+정적 배포라 지금은 웹 화면만 올라갑니다. 페달 영상 분석 서버(API)는 별도 호스팅이 필요하며, 연결되지 않으면 화면에 원인과 실행 방법을 안내합니다.
 
 ## 전체 서비스 실행
 
