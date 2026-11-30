@@ -1,0 +1,27 @@
+[
+  {
+    "requested_seconds": 0.0,
+    "decoded_pts_ms": 0.0,
+    "foot_detections_at_0_1": [
+      {
+        "box": [
+          0.0,
+          203.9127960205078,
+          97.3791275024414,
+          264.1372985839844
+        ],
+        "score": 0.31618091464042664
+      }
+    ]
+  },
+  {
+    "requested_seconds": 4.0,
+    "decoded_pts_ms": 4004.0000000000005,
+    "foot_detections_at_0_1": []
+  },
+  {
+    "requested_seconds": 8.0,
+    "decoded_pts_ms": 8008.000000000001,
+    "foot_detections_at_0_1": []
+  }
+]

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type DragEvent } from "react";
 import { CameraIcon, ChevronIcon, PlayIcon } from "@/components/Icons";
 import { ObjectDetectionView } from "@/components/ObjectDetectionView";
+import { PedalVideoDemo } from "@/components/PedalVideoDemo";
 import { PageHeader, SampleBadge } from "@/components/ui";
 import { pedalSamples } from "@/lib/pedal";
 
@@ -40,6 +41,34 @@ function UploadCard({ kind, file, preview, demo, onFile }: { kind: UploadKind; f
 }
 
 export function VideoAnalysisPage() {
+  const [mode, setMode] = useState<"choose" | "pedal" | "prototype">("choose");
+  return (
+    <>
+      {mode === "choose" ? <>
+        <PageHeader title="촬영 영상 분석" description="로컬 페달 영상 시연 또는 기존 두 영상 화면을 선택합니다." />
+        <section className="grid gap-4 lg:grid-cols-2">
+          <article className="rounded-[28px] border border-[#bfd5f6] bg-white p-6 shadow-[0_10px_28px_rgba(36,108,226,.08)]">
+            <p className="text-xs font-extrabold text-brand">업로드 영상 실제 분석</p>
+            <h1 className="mt-2 text-2xl font-black">페달 영상 시연</h1>
+            <p className="mt-3 text-sm leading-relaxed text-muted">기본 페달 영상이 자동으로 준비됩니다. 분석을 시작하면 로컬 서버가 영상에서 페달 상태를 추정해 재생 화면에 표시합니다.</p>
+            <button onClick={() => setMode("pedal")} className="mt-5 rounded-xl bg-brand px-5 py-3 text-sm font-extrabold text-white">페달 영상 시연 열기</button>
+          </article>
+          <article className="rounded-[28px] border border-line bg-white p-6">
+            <p className="text-xs font-extrabold text-muted">기존 화면 프로토타입</p>
+            <h2 className="mt-2 text-xl font-black">두 영상 분석 화면</h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted">전방·페달 영상 선택과 합성 결과를 이용한 기존 화면 흐름입니다.</p>
+            <button onClick={() => setMode("prototype")} className="mt-5 rounded-xl border border-line px-5 py-3 text-sm font-bold text-muted">기존 프로토타입 열기</button>
+          </article>
+        </section>
+      </> : <>
+        <div><button onClick={() => setMode("choose")} className="rounded-lg border border-line bg-white px-4 py-2 text-xs font-bold text-muted">← 분석 방식 선택</button></div>
+        {mode === "pedal" ? <PedalVideoDemo /> : <LegacyVideoAnalysisPage />}
+      </>}
+    </>
+  );
+}
+
+function LegacyVideoAnalysisPage() {
   const [files, setFiles] = useState<Record<UploadKind, File | null>>({ front: null, pedal: null });
   const [previews, setPreviews] = useState<Record<UploadKind, string | null>>({ front: null, pedal: null });
   const [demo, setDemo] = useState(false);

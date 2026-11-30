@@ -1,0 +1,288 @@
+[
+  {
+    "requested_seconds": 0.4,
+    "decoded_pts_ms": 400.0,
+    "template_probe": {
+      "label": "none",
+      "scores": {
+        "none": 0.9998542070388794,
+        "brake": 0.2371121197938919,
+        "accelerator": 0.16418316960334778
+      },
+      "margin": 0.7627420872449875
+    }
+  },
+  {
+    "requested_seconds": 0.8,
+    "decoded_pts_ms": 800.0,
+    "template_probe": {
+      "label": "none",
+      "scores": {
+        "none": 0.969367265701294,
+        "brake": 0.2349575310945511,
+        "accelerator": 0.15975958108901978
+      },
+      "margin": 0.7344097346067429
+    }
+  },
+  {
+    "requested_seconds": 1.2,
+    "decoded_pts_ms": 1200.0,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.4588036835193634,
+        "brake": 0.46885916590690613,
+        "accelerator": 0.1913013458251953
+      },
+      "margin": 0.010055482387542725
+    }
+  },
+  {
+    "requested_seconds": 2.0,
+    "decoded_pts_ms": 2000.0,
+    "template_probe": {
+      "label": "brake",
+      "scores": {
+        "none": 0.2257770448923111,
+        "brake": 0.9283697009086609,
+        "accelerator": 0.1987099051475525
+      },
+      "margin": 0.7025926560163498
+    }
+  },
+  {
+    "requested_seconds": 2.8,
+    "decoded_pts_ms": 2800.0000000000005,
+    "template_probe": {
+      "label": "brake",
+      "scores": {
+        "none": 0.22373884916305542,
+        "brake": 0.7786902189254761,
+        "accelerator": 0.1492462158203125
+      },
+      "margin": 0.5549513697624207
+    }
+  },
+  {
+    "requested_seconds": 3.6,
+    "decoded_pts_ms": 3600.0,
+    "template_probe": {
+      "label": "brake",
+      "scores": {
+        "none": 0.21811388432979584,
+        "brake": 0.8167999982833862,
+        "accelerator": 0.18514688313007355
+      },
+      "margin": 0.5986861139535904
+    }
+  },
+  {
+    "requested_seconds": 4.4,
+    "decoded_pts_ms": 4400.0,
+    "template_probe": {
+      "label": "accelerator",
+      "scores": {
+        "none": 0.16137991845607758,
+        "brake": 0.23133067786693573,
+        "accelerator": 0.7807593941688538
+      },
+      "margin": 0.549428716301918
+    }
+  },
+  {
+    "requested_seconds": 5.2,
+    "decoded_pts_ms": 5200.0,
+    "template_probe": {
+      "label": "accelerator",
+      "scores": {
+        "none": 0.16923049092292786,
+        "brake": 0.1754111349582672,
+        "accelerator": 0.987214982509613
+      },
+      "margin": 0.8118038475513458
+    }
+  },
+  {
+    "requested_seconds": 5.6,
+    "decoded_pts_ms": 5600.000000000001,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.15322697162628174,
+        "brake": 0.3880620002746582,
+        "accelerator": 0.5197119116783142
+      },
+      "margin": 0.131649911403656
+    }
+  },
+  {
+    "requested_seconds": 6.0,
+    "decoded_pts_ms": 6000.0,
+    "template_probe": {
+      "label": "brake",
+      "scores": {
+        "none": 0.23988011479377747,
+        "brake": 0.8283485770225525,
+        "accelerator": 0.11178720742464066
+      },
+      "margin": 0.588468462228775
+    }
+  },
+  {
+    "requested_seconds": 6.8,
+    "decoded_pts_ms": 6800.0,
+    "template_probe": {
+      "label": "brake",
+      "scores": {
+        "none": 0.1984863132238388,
+        "brake": 0.8732702732086182,
+        "accelerator": 0.15942437946796417
+      },
+      "margin": 0.6747839599847794
+    }
+  },
+  {
+    "requested_seconds": 7.6,
+    "decoded_pts_ms": 7600.000000000001,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.1557578295469284,
+        "brake": 0.617773711681366,
+        "accelerator": 0.25562116503715515
+      },
+      "margin": 0.3621525466442108
+    }
+  },
+  {
+    "requested_seconds": 8.0,
+    "decoded_pts_ms": 8000.0,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.13786819577217102,
+        "brake": 0.2532576620578766,
+        "accelerator": 0.6968428492546082
+      },
+      "margin": 0.44358518719673157
+    }
+  },
+  {
+    "requested_seconds": 8.4,
+    "decoded_pts_ms": 8400.0,
+    "template_probe": {
+      "label": "accelerator",
+      "scores": {
+        "none": 0.1455690562725067,
+        "brake": 0.20906740427017212,
+        "accelerator": 0.9650276899337769
+      },
+      "margin": 0.7559602856636047
+    }
+  },
+  {
+    "requested_seconds": 9.2,
+    "decoded_pts_ms": 9200.000000000002,
+    "template_probe": {
+      "label": "accelerator",
+      "scores": {
+        "none": 0.1480391025543213,
+        "brake": 0.2109081894159317,
+        "accelerator": 0.9686486721038818
+      },
+      "margin": 0.7577404826879501
+    }
+  },
+  {
+    "requested_seconds": 9.6,
+    "decoded_pts_ms": 9600.0,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.14228478074073792,
+        "brake": 0.2679614722728729,
+        "accelerator": 0.6584538817405701
+      },
+      "margin": 0.39049240946769714
+    }
+  },
+  {
+    "requested_seconds": 10.0,
+    "decoded_pts_ms": 10000.0,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.17549394071102142,
+        "brake": 0.6331081390380859,
+        "accelerator": 0.23773570358753204
+      },
+      "margin": 0.3953724354505539
+    }
+  },
+  {
+    "requested_seconds": 11.0,
+    "decoded_pts_ms": 11000.0,
+    "template_probe": {
+      "label": null,
+      "scores": {
+        "none": 0.7222054600715637,
+        "brake": 0.06561579555273056,
+        "accelerator": 0.1543022096157074
+      },
+      "margin": 0.5679032504558563
+    }
+  },
+  {
+    "requested_seconds": 11.6,
+    "decoded_pts_ms": 11600.0,
+    "template_probe": {
+      "label": "none",
+      "scores": {
+        "none": 0.8230821490287781,
+        "brake": 0.06936263293027878,
+        "accelerator": 0.15589982271194458
+      },
+      "margin": 0.6671823263168335
+    }
+  },
+  {
+    "requested_seconds": 12.4,
+    "decoded_pts_ms": 12400.0,
+    "template_probe": {
+      "label": "none",
+      "scores": {
+        "none": 0.8953339457511902,
+        "brake": 0.10171288996934891,
+        "accelerator": 0.165312722325325
+      },
+      "margin": 0.7300212234258652
+    }
+  },
+  {
+    "requested_seconds": 12.8,
+    "decoded_pts_ms": 12800.0,
+    "template_probe": {
+      "label": "none",
+      "scores": {
+        "none": 0.8953542709350586,
+        "brake": 0.1014392077922821,
+        "accelerator": 0.16435545682907104
+      },
+      "margin": 0.7309988141059875
+    }
+  },
+  {
+    "requested_seconds": 13.2,
+    "decoded_pts_ms": 13200.000000000002,
+    "template_probe": {
+      "label": "none",
+      "scores": {
+        "none": 0.8940221071243286,
+        "brake": 0.10192487388849258,
+        "accelerator": 0.16309787333011627
+      },
+      "margin": 0.7309242337942123
+    }
+  }
+]

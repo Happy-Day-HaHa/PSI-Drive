@@ -1,0 +1,44 @@
+{
+  "checked_date_kst": "2026-11-17",
+  "title": "Accelerator & brake pedals (automatic)",
+  "publisher": "Drive / NZTA and ACC",
+  "source_page": "https://drive.govt.nz/restricted-licence/skills/set-up-and-get-moving/using-the-pedals-and-gearshift-auto",
+  "source_video": "https://www.youtube.com/watch?v=vD_2LFD2SUM",
+  "download_format": "137; video only H.264 1080p",
+  "source_stream_duration_ms": 67480,
+  "source_metadata_duration_seconds": 68,
+  "selected_video": "pedal.mp4",
+  "operations": "Three original footwell shots concatenated, resized 1920x1080 -> 960x540, mute, no synthetic pixels/frames/slow motion; discontinuous teaching footage, not uninterrupted driving.",
+  "segments": [
+    {
+      "source_start_ms": 27600,
+      "source_end_ms_exclusive": 30480,
+      "output_start_ms": 0,
+      "output_end_ms_exclusive": 2880
+    },
+    {
+      "source_start_ms": 34880,
+      "source_end_ms_exclusive": 42720,
+      "output_start_ms": 2880,
+      "output_end_ms_exclusive": 10720
+    },
+    {
+      "source_start_ms": 49560,
+      "source_end_ms_exclusive": 52160,
+      "output_start_ms": 10720,
+      "output_end_ms_exclusive": 13320
+    }
+  ],
+  "use": "Local technical demo only; permission for modified/commercial/public redistribution not verified; no contact sent.",
+  "terms_url": "https://drive.govt.nz/about-us/terms-of-use",
+  "model": {
+    "selected": false,
+    "repo": "tonyassi/foot-detection",
+    "revision": "2ca03a582095eb7cd7f0840a2f88ee9ed35df1e9",
+    "filename": "fasterrcnn_foot.pth",
+    "license_as_model_card": "MIT",
+    "download_url": "https://huggingface.co/tonyassi/foot-detection/resolve/2ca03a582095eb7cd7f0840a2f88ee9ed35df1e9/fasterrcnn_foot.pth",
+    "load": "Complete state_dict; weights_only=True; no remote code; weights=None, weights_backbone=None",
+    "result": "CPU inference succeeded; missed right shoe or detected small sole fragment. Not usable for state rules in inspected frames."
+  }
+}

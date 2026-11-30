@@ -1,0 +1,49 @@
+{
+  "roi_xywh": [
+    440,
+    60,
+    490,
+    450
+  ],
+  "patch_size": [
+    96,
+    96
+  ],
+  "comparison": "TM_CCOEFF_NORMED",
+  "min_score": 0.75,
+  "min_margin": 0.08,
+  "templates": {
+    "none": [
+      "templates/none-0.png",
+      "templates/none-1.png",
+      "templates/none-2.png"
+    ],
+    "brake": [
+      "templates/brake-0.png",
+      "templates/brake-1.png",
+      "templates/brake-2.png",
+      "templates/brake-3.png"
+    ],
+    "accelerator": [
+      "templates/accelerator-0.png",
+      "templates/accelerator-1.png"
+    ]
+  },
+  "reference_provenance_seconds_only_for_rebuilding": {
+    "none": [
+      0.2,
+      11.2,
+      12.0
+    ],
+    "brake": [
+      1.6,
+      3.2,
+      6.4,
+      10.4
+    ],
+    "accelerator": [
+      4.8,
+      8.8
+    ]
+  }
+}

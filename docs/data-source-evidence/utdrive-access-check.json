@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-16T22:00:37.978309+09:00",
+  "official_page": "https://utdrive.utdallas.edu/corpus/",
+  "official_classical_download": "https://www.dropbox.com/sh/r77op8m2ffi333t/AACakNDKto5Q4j4DlN6OcZBXa?dl=0",
+  "resolved_url": "https://www.dropbox.com/scl/fo/wbv3rj78xxfduq4vv856y/AKuxbTb_ekRP6hxuFfU7eT4?rlkey=ivqomyg3f0w41vb0ae1ex9dza&dl=0",
+  "browser_title": "Dropbox - 파일 삭제됨 - 삶이 편리해집니다.",
+  "visible_heading": "이 항목은 삭제되었습니다.",
+  "method": "Official page freshly retrieved with curl; download opened in browser and inspected accessibility state.",
+  "recovery_checks": [
+    "GitHub public repository search UTDrive: results are unrelated driver-education/driver repositories.",
+    "Official WordPress public media search sample: no entries.",
+    "Targeted public search for UTDrive sample, dm1001 and MAT: documentation/papers, no usable session found."
+  ],
+  "sample_acquired": false,
+  "implementation_started": false,
+  "reason": "No actual UTDrive session video or signal files available at verified public download. No mock substitution or external contact performed."
+}

@@ -1,0 +1,3 @@
+# Local-only educational clip and derived analysis. Do not publish these assets.
+*.mp4
+result.json

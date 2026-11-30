@@ -1,0 +1,226 @@
+{
+  "scope": "Stage 02 only; same-sample manual visual comparison, not an accuracy benchmark or UI check",
+  "video": "/pedal-demo/pedal.mp4",
+  "video_sha256": "26b974002acda46f2ffb0fe551507567f9c16960ced9b6af457faf9270a23267",
+  "web_copy_byte_identical": true,
+  "decoded_samples": 333,
+  "duration_ms": 13320,
+  "decoded_pts_ms": {
+    "first": 0,
+    "last": 13280,
+    "interval": 40
+  },
+  "contract_check": "passed",
+  "representative_lookup": [
+    {
+      "time_ms": 400,
+      "label": "none"
+    },
+    {
+      "time_ms": 2000,
+      "label": "brake"
+    },
+    {
+      "time_ms": 5200,
+      "label": "accelerator"
+    },
+    {
+      "time_ms": 8400,
+      "label": "accelerator"
+    },
+    {
+      "time_ms": 9200,
+      "label": "accelerator"
+    },
+    {
+      "time_ms": 12400,
+      "label": "none"
+    }
+  ],
+  "visual_review": "Viewed overview-1..4.jpg (0..13.2s every 200ms) and transitions-1..2.jpg (40ms neighbors around main output transitions). Labels overlaid from actual result, not used as inference input. Also viewed transitions-late.jpg: all five late null intervals and surrounding frames (16 frames).",
+  "accelerator_hold_intervals_ms": [
+    [
+      4320,
+      5480
+    ],
+    [
+      8120,
+      9520
+    ]
+  ],
+  "known_limitations": [
+    "Transition nulls retained; no smoothing.",
+    "Short none/null flicker late in clip; no forced fill.",
+    "Static appearance estimates posture, not measured pedal force.",
+    "Edited educational clip, not continuous driving."
+  ],
+  "segments": [
+    {
+      "start_ms": 0,
+      "label": "none",
+      "end_ms": 1080
+    },
+    {
+      "start_ms": 1080,
+      "label": null,
+      "end_ms": 1560
+    },
+    {
+      "start_ms": 1560,
+      "label": "brake",
+      "end_ms": 3920
+    },
+    {
+      "start_ms": 3920,
+      "label": null,
+      "end_ms": 4320
+    },
+    {
+      "start_ms": 4320,
+      "label": "accelerator",
+      "end_ms": 5480
+    },
+    {
+      "start_ms": 5480,
+      "label": null,
+      "end_ms": 5840
+    },
+    {
+      "start_ms": 5840,
+      "label": "brake",
+      "end_ms": 7520
+    },
+    {
+      "start_ms": 7520,
+      "label": null,
+      "end_ms": 8120
+    },
+    {
+      "start_ms": 8120,
+      "label": "accelerator",
+      "end_ms": 9520
+    },
+    {
+      "start_ms": 9520,
+      "label": null,
+      "end_ms": 10080
+    },
+    {
+      "start_ms": 10080,
+      "label": "brake",
+      "end_ms": 10720
+    },
+    {
+      "start_ms": 10720,
+      "label": "none",
+      "end_ms": 11000
+    },
+    {
+      "start_ms": 11000,
+      "label": null,
+      "end_ms": 11040
+    },
+    {
+      "start_ms": 11040,
+      "label": "none",
+      "end_ms": 11240
+    },
+    {
+      "start_ms": 11240,
+      "label": null,
+      "end_ms": 11280
+    },
+    {
+      "start_ms": 11280,
+      "label": "none",
+      "end_ms": 11760
+    },
+    {
+      "start_ms": 11760,
+      "label": null,
+      "end_ms": 11800
+    },
+    {
+      "start_ms": 11800,
+      "label": "none",
+      "end_ms": 11880
+    },
+    {
+      "start_ms": 11880,
+      "label": null,
+      "end_ms": 11920
+    },
+    {
+      "start_ms": 11920,
+      "label": "none",
+      "end_ms": 12080
+    },
+    {
+      "start_ms": 12080,
+      "label": null,
+      "end_ms": 12160
+    },
+    {
+      "start_ms": 12160,
+      "label": "none",
+      "end_ms": 13320
+    }
+  ],
+  "failure_checks": [
+    {
+      "case": "missing-video",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: Missing input video: <temporary>/missing.mp4"
+    },
+    {
+      "case": "missing-template",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: Missing template: <temporary>/missing.png"
+    },
+    {
+      "case": "broken-video",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: Cannot open/decode video: <temporary>/broken.mp4"
+    },
+    {
+      "case": "truncated-video",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: Incomplete/corrupt video: decoded 160, expected 333 frames"
+    },
+    {
+      "case": "out-of-bounds-roi",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: ROI exceeds decoded frame dimensions 960x540"
+    },
+    {
+      "case": "invalid-threshold",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: min_score must be finite and within [-1, 1]"
+    },
+    {
+      "case": "corrupt-template",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: Cannot read/decode template: <temporary>/broken.png"
+    },
+    {
+      "case": "invalid-json",
+      "exit_code": 1,
+      "output_created": false,
+      "error": "error: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "case": "failure-preserves-existing-output",
+      "exit_code": 1,
+      "unchanged": true
+    }
+  ],
+  "fresh_rerun": "/private/tmp/psi-pedal-02-rerun.json byte-identical to result.json; CLI never reads old result",
+  "result_sha256": "58306c0d5b923995abf4e49ec40036789a4c4317f3d34def8fa31d4b3a263d25"
+}

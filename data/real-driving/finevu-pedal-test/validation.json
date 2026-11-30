@@ -1,0 +1,11 @@
+{
+  "decoded_without_errors": true,
+  "actual_frame_PTS_validated_by_existing_analyzer": true,
+  "current_config": "data/real-driving/pedal-demo-selection/rule-probe.json",
+  "duration_ms": 20040,
+  "sample_count": 501,
+  "label_counts": {
+    "null": 501
+  },
+  "interpretation": "Format compatibility check only. Fixed templates for the earlier Drive sample do not establish accuracy on this independent IR camera footage."
+}

@@ -1,0 +1,49 @@
+{
+  "acquired_date_kst": "2026-11-17",
+  "source_url": "https://www.youtube.com/watch?v=z4mbkTCb1Go",
+  "source_title": "[ LXQ3300 3CH ] 야간주행영상",
+  "channel": "FineVu · FineDrive · FineCaddie",
+  "channel_url": "https://www.youtube.com/channel/UCuUUGpEaL_wmRGW1zHzmX_Q",
+  "published": "20241206",
+  "download_format": "137",
+  "download_type": "public platform H264 video-only rendition; not original camera file",
+  "license_metadata": null,
+  "reuse_status": "Source description restricts unapproved use. Local review only; external redistribution/commercial/training permission not obtained.",
+  "processing": {
+    "input": "source.mp4",
+    "crop_xywh": [
+      0,
+      540,
+      960,
+      540
+    ],
+    "output": "pedal-upload-25fps.mp4",
+    "fps_change": "30 to 25 CFR; no speed change",
+    "scale": "none; crop only",
+    "audio": "none"
+  },
+  "assets": {
+    "source.mp4": {
+      "sha256": "54645413f790d9df75fffc7dfad790d1faffd7a4ec855036d890e606524515a7",
+      "bytes": 6740593,
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "duration": "20.033333",
+      "nb_read_frames": "601"
+    },
+    "pedal-upload-25fps.mp4": {
+      "sha256": "b4c14af405613e6523b01bf2fb3fe1b05b6ccee9d61377a79aa343132057425a",
+      "bytes": 1195483,
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "duration": "20.040000",
+      "nb_read_frames": "501"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "pretrained encoder execution only; pedal head NOT trained or evaluated",
+  "backbone_sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "cuda": false,
+  "mps": false,
+  "records": [
+    {
+      "video": "data/real-driving/pedal-demo-selection/pedal.mp4",
+      "source_sha256": "26b974002acda46f2ffb0fe551507567f9c16960ced9b6af457faf9270a23267",
+      "pts_ms": 0.0,
+      "input_shape": [
+        540,
+        960,
+        3
+      ],
+      "features": [
+        1,
+        960
+      ],
+      "feature_norm": 10.880578994750977,
+      "elapsed_seconds": 0.08215750000090338
+    },
+    {
+      "video": "data/real-driving/finevu-pedal-test/pedal-upload-25fps.mp4",
+      "source_sha256": "b4c14af405613e6523b01bf2fb3fe1b05b6ccee9d61377a79aa343132057425a",
+      "pts_ms": 0.0,
+      "input_shape": [
+        540,
+        960,
+        3
+      ],
+      "features": [
+        1,
+        960
+      ],
+      "feature_norm": 14.36793041229248,
+      "elapsed_seconds": 0.06367691700143041
+    },
+    {
+      "video": "data/real-driving/tedward-pedal-sample/pedal.mp4",
+      "source_sha256": "66b3e7c94fff47174b45d9757c95f0fdbee895272ac9170719af8d13d25b0214",
+      "pts_ms": 0.0,
+      "input_shape": [
+        266,
+        614,
+        3
+      ],
+      "features": [
+        1,
+        960
+      ],
+      "feature_norm": 12.726542472839355,
+      "elapsed_seconds": 0.05713116700644605
+    }
+  ]
+}

@@ -1,0 +1,2108 @@
+{
+  "checked_at": "2026-11-16T11:56:52.840846+09:00",
+  "source": "https://api.figshare.com/v2/articles/29068553",
+  "title": "CANdid",
+  "description": "<p dir=\"ltr\">A collection of CAN bus data from multiple vehicles, along with GPS data and detailed labels of actions performed, with video of the driver and vehicle instrument cluster.</p>",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files_count": 418,
+  "files": [
+    {
+      "name": "2_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54550940"
+    },
+    {
+      "name": "2_brakes_CAN.log",
+      "size": 8493164,
+      "download_url": "https://ndownloader.figshare.com/files/54551156"
+    },
+    {
+      "name": "2_brakes_meta.json",
+      "size": 599,
+      "download_url": "https://ndownloader.figshare.com/files/54550946"
+    },
+    {
+      "name": "2_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54550952"
+    },
+    {
+      "name": "2_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54550949"
+    },
+    {
+      "name": "2_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54550955"
+    },
+    {
+      "name": "2_indicator_meta.json",
+      "size": 631,
+      "download_url": "https://ndownloader.figshare.com/files/54550961"
+    },
+    {
+      "name": "2_indicator_CAN.log",
+      "size": 15396798,
+      "download_url": "https://ndownloader.figshare.com/files/54551552"
+    },
+    {
+      "name": "2_steering_annot.log",
+      "size": 216,
+      "download_url": "https://ndownloader.figshare.com/files/54550964"
+    },
+    {
+      "name": "2_steering_GPS.log",
+      "size": 5454,
+      "download_url": "https://ndownloader.figshare.com/files/54551000"
+    },
+    {
+      "name": "2_steering_meta.json",
+      "size": 643,
+      "download_url": "https://ndownloader.figshare.com/files/54550976"
+    },
+    {
+      "name": "2_steering_CAN.log",
+      "size": 10598262,
+      "download_url": "https://ndownloader.figshare.com/files/54551243"
+    },
+    {
+      "name": "2_lights_GPS.log",
+      "size": 6750,
+      "download_url": "https://ndownloader.figshare.com/files/54550970"
+    },
+    {
+      "name": "2_lights_meta.json",
+      "size": 642,
+      "download_url": "https://ndownloader.figshare.com/files/54550982"
+    },
+    {
+      "name": "2_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54550988"
+    },
+    {
+      "name": "2_lights_CAN.log",
+      "size": 13077892,
+      "download_url": "https://ndownloader.figshare.com/files/54551306"
+    },
+    {
+      "name": "2_driving_meta_pt1.json",
+      "size": 596,
+      "download_url": "https://ndownloader.figshare.com/files/54550994"
+    },
+    {
+      "name": "2_driving_GPS_pt3.log",
+      "size": 46614,
+      "download_url": "https://ndownloader.figshare.com/files/54550979"
+    },
+    {
+      "name": "2_driving_CAN_continuous.log",
+      "size": 122602972,
+      "download_url": "https://ndownloader.figshare.com/files/54551972"
+    },
+    {
+      "name": "2_driving_GPS_pt1.log",
+      "size": 100176,
+      "download_url": "https://ndownloader.figshare.com/files/54550991"
+    },
+    {
+      "name": "2_driving_CAN_pt2.log",
+      "size": 122602972,
+      "download_url": "https://ndownloader.figshare.com/files/54551978"
+    },
+    {
+      "name": "2_driving_CAN_pt3.log",
+      "size": 89458822,
+      "download_url": "https://ndownloader.figshare.com/files/54551969"
+    },
+    {
+      "name": "2_driving_GPS_pt2.log",
+      "size": 63635,
+      "download_url": "https://ndownloader.figshare.com/files/54551009"
+    },
+    {
+      "name": "2_driving_meta_pt2.json",
+      "size": 596,
+      "download_url": "https://ndownloader.figshare.com/files/54551015"
+    },
+    {
+      "name": "2_driving_CAN_pt1.log",
+      "size": 192644780,
+      "download_url": "https://ndownloader.figshare.com/files/54551984"
+    },
+    {
+      "name": "2_driving_meta_pt3.json",
+      "size": 595,
+      "download_url": "https://ndownloader.figshare.com/files/54551018"
+    },
+    {
+      "name": "2_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551003"
+    },
+    {
+      "name": "2_gears_meta.json",
+      "size": 625,
+      "download_url": "https://ndownloader.figshare.com/files/54551012"
+    },
+    {
+      "name": "2_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551045"
+    },
+    {
+      "name": "2_gears_CAN.log",
+      "size": 15358112,
+      "download_url": "https://ndownloader.figshare.com/files/54551585"
+    },
+    {
+      "name": "2_engine_GPS.log",
+      "size": 17010,
+      "download_url": "https://ndownloader.figshare.com/files/54551024"
+    },
+    {
+      "name": "2_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551021"
+    },
+    {
+      "name": "2_engine_meta.json",
+      "size": 599,
+      "download_url": "https://ndownloader.figshare.com/files/54551033"
+    },
+    {
+      "name": "2_engine_CAN.log",
+      "size": 33032784,
+      "download_url": "https://ndownloader.figshare.com/files/54551876"
+    },
+    {
+      "name": "3_brakes_CAN.log",
+      "size": 4169146,
+      "download_url": "https://ndownloader.figshare.com/files/54551117"
+    },
+    {
+      "name": "3_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54551027"
+    },
+    {
+      "name": "3_brakes_meta.json",
+      "size": 582,
+      "download_url": "https://ndownloader.figshare.com/files/54551030"
+    },
+    {
+      "name": "3_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551063"
+    },
+    {
+      "name": "3_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551036"
+    },
+    {
+      "name": "3_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551066"
+    },
+    {
+      "name": "3_indicator_CAN.log",
+      "size": 7572560,
+      "download_url": "https://ndownloader.figshare.com/files/54551285"
+    },
+    {
+      "name": "3_indicator_meta.json",
+      "size": 614,
+      "download_url": "https://ndownloader.figshare.com/files/54551042"
+    },
+    {
+      "name": "3_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551075"
+    },
+    {
+      "name": "3_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551069"
+    },
+    {
+      "name": "3_steering_CAN.log",
+      "size": 7561916,
+      "download_url": "https://ndownloader.figshare.com/files/54551270"
+    },
+    {
+      "name": "3_steering_meta.json",
+      "size": 626,
+      "download_url": "https://ndownloader.figshare.com/files/54551060"
+    },
+    {
+      "name": "3_lights_GPS.log",
+      "size": 6750,
+      "download_url": "https://ndownloader.figshare.com/files/54551081"
+    },
+    {
+      "name": "3_lights_CAN.log",
+      "size": 6429088,
+      "download_url": "https://ndownloader.figshare.com/files/54551219"
+    },
+    {
+      "name": "3_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551048"
+    },
+    {
+      "name": "3_lights_meta.json",
+      "size": 625,
+      "download_url": "https://ndownloader.figshare.com/files/54551102"
+    },
+    {
+      "name": "3_driving_CAN.log",
+      "size": 77387857,
+      "download_url": "https://ndownloader.figshare.com/files/54551966"
+    },
+    {
+      "name": "3_driving_meta.json",
+      "size": 579,
+      "download_url": "https://ndownloader.figshare.com/files/54551093"
+    },
+    {
+      "name": "3_driving_GPS.log",
+      "size": 81323,
+      "download_url": "https://ndownloader.figshare.com/files/54551126"
+    },
+    {
+      "name": "3_driving_CAN_continuous.log",
+      "size": 77098570,
+      "download_url": "https://ndownloader.figshare.com/files/54551963"
+    },
+    {
+      "name": "3_gears_CAN.log",
+      "size": 7549676,
+      "download_url": "https://ndownloader.figshare.com/files/54551279"
+    },
+    {
+      "name": "3_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551129"
+    },
+    {
+      "name": "3_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551120"
+    },
+    {
+      "name": "3_gears_meta.json",
+      "size": 608,
+      "download_url": "https://ndownloader.figshare.com/files/54551087"
+    },
+    {
+      "name": "3_engine_meta.json",
+      "size": 582,
+      "download_url": "https://ndownloader.figshare.com/files/54551111"
+    },
+    {
+      "name": "3_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551090"
+    },
+    {
+      "name": "3_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551108"
+    },
+    {
+      "name": "3_engine_CAN.log",
+      "size": 16211592,
+      "download_url": "https://ndownloader.figshare.com/files/54551645"
+    },
+    {
+      "name": "9_brakes_CAN.log",
+      "size": 3091762,
+      "download_url": "https://ndownloader.figshare.com/files/54551189"
+    },
+    {
+      "name": "9_brakes_meta.json",
+      "size": 579,
+      "download_url": "https://ndownloader.figshare.com/files/54551105"
+    },
+    {
+      "name": "9_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54551084"
+    },
+    {
+      "name": "9_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551114"
+    },
+    {
+      "name": "9_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551147"
+    },
+    {
+      "name": "9_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551138"
+    },
+    {
+      "name": "9_indicator_CAN.log",
+      "size": 5623934,
+      "download_url": "https://ndownloader.figshare.com/files/54551276"
+    },
+    {
+      "name": "9_indicator_meta.json",
+      "size": 611,
+      "download_url": "https://ndownloader.figshare.com/files/54551159"
+    },
+    {
+      "name": "9_steering_CAN.log",
+      "size": 5626424,
+      "download_url": "https://ndownloader.figshare.com/files/54551309"
+    },
+    {
+      "name": "9_steering_meta.json",
+      "size": 623,
+      "download_url": "https://ndownloader.figshare.com/files/54551123"
+    },
+    {
+      "name": "9_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551144"
+    },
+    {
+      "name": "9_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551153"
+    },
+    {
+      "name": "9_lights_meta.json",
+      "size": 622,
+      "download_url": "https://ndownloader.figshare.com/files/54551171"
+    },
+    {
+      "name": "9_lights_CAN.log",
+      "size": 4786868,
+      "download_url": "https://ndownloader.figshare.com/files/54551291"
+    },
+    {
+      "name": "9_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551210"
+    },
+    {
+      "name": "9_lights_GPS.log",
+      "size": 6750,
+      "download_url": "https://ndownloader.figshare.com/files/54551162"
+    },
+    {
+      "name": "9_driving_CAN.log",
+      "size": 95656994,
+      "download_url": "https://ndownloader.figshare.com/files/54551975"
+    },
+    {
+      "name": "9_driving_CAN_continuous.log",
+      "size": 38641498,
+      "download_url": "https://ndownloader.figshare.com/files/54551915"
+    },
+    {
+      "name": "9_driving_GPS.log",
+      "size": 135054,
+      "download_url": "https://ndownloader.figshare.com/files/54551174"
+    },
+    {
+      "name": "9_driving_meta.json",
+      "size": 576,
+      "download_url": "https://ndownloader.figshare.com/files/54551198"
+    },
+    {
+      "name": "9_gears_meta.json",
+      "size": 605,
+      "download_url": "https://ndownloader.figshare.com/files/54551165"
+    },
+    {
+      "name": "9_gears_CAN.log",
+      "size": 5633882,
+      "download_url": "https://ndownloader.figshare.com/files/54551510"
+    },
+    {
+      "name": "9_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551213"
+    },
+    {
+      "name": "9_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551195"
+    },
+    {
+      "name": "9_engine_meta.json",
+      "size": 579,
+      "download_url": "https://ndownloader.figshare.com/files/54551216"
+    },
+    {
+      "name": "9_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551228"
+    },
+    {
+      "name": "9_engine_CAN.log",
+      "size": 12088760,
+      "download_url": "https://ndownloader.figshare.com/files/54551429"
+    },
+    {
+      "name": "9_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551204"
+    },
+    {
+      "name": "4_brakes_CAN.log",
+      "size": 8030658,
+      "download_url": "https://ndownloader.figshare.com/files/54551558"
+    },
+    {
+      "name": "4_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551192"
+    },
+    {
+      "name": "4_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54551255"
+    },
+    {
+      "name": "4_brakes_meta.json",
+      "size": 584,
+      "download_url": "https://ndownloader.figshare.com/files/54551207"
+    },
+    {
+      "name": "4_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551180"
+    },
+    {
+      "name": "4_indicator_meta.json",
+      "size": 616,
+      "download_url": "https://ndownloader.figshare.com/files/54551183"
+    },
+    {
+      "name": "4_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551231"
+    },
+    {
+      "name": "4_indicator_CAN.log",
+      "size": 14614462,
+      "download_url": "https://ndownloader.figshare.com/files/54551708"
+    },
+    {
+      "name": "4_steering_meta.json",
+      "size": 628,
+      "download_url": "https://ndownloader.figshare.com/files/54551249"
+    },
+    {
+      "name": "4_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551252"
+    },
+    {
+      "name": "4_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551237"
+    },
+    {
+      "name": "4_steering_CAN.log",
+      "size": 14620148,
+      "download_url": "https://ndownloader.figshare.com/files/54551720"
+    },
+    {
+      "name": "4_lights_CAN.log",
+      "size": 12421146,
+      "download_url": "https://ndownloader.figshare.com/files/54551717"
+    },
+    {
+      "name": "4_lights_GPS.log",
+      "size": 6804,
+      "download_url": "https://ndownloader.figshare.com/files/54551261"
+    },
+    {
+      "name": "4_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551258"
+    },
+    {
+      "name": "4_lights_meta.json",
+      "size": 627,
+      "download_url": "https://ndownloader.figshare.com/files/54551225"
+    },
+    {
+      "name": "4_driving_meta.json",
+      "size": 582,
+      "download_url": "https://ndownloader.figshare.com/files/54551246"
+    },
+    {
+      "name": "4_driving_GPS.log",
+      "size": 106218,
+      "download_url": "https://ndownloader.figshare.com/files/54551318"
+    },
+    {
+      "name": "4_driving_CAN.log",
+      "size": 195627972,
+      "download_url": "https://ndownloader.figshare.com/files/54552002"
+    },
+    {
+      "name": "4_driving_CAN_continuous.log",
+      "size": 169618826,
+      "download_url": "https://ndownloader.figshare.com/files/54551990"
+    },
+    {
+      "name": "4_gears_meta.json",
+      "size": 610,
+      "download_url": "https://ndownloader.figshare.com/files/54551264"
+    },
+    {
+      "name": "4_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551273"
+    },
+    {
+      "name": "4_gears_CAN.log",
+      "size": 14626272,
+      "download_url": "https://ndownloader.figshare.com/files/54551738"
+    },
+    {
+      "name": "4_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551321"
+    },
+    {
+      "name": "4_engine_CAN.log",
+      "size": 31411188,
+      "download_url": "https://ndownloader.figshare.com/files/54551900"
+    },
+    {
+      "name": "4_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551300"
+    },
+    {
+      "name": "4_engine_meta.json",
+      "size": 584,
+      "download_url": "https://ndownloader.figshare.com/files/54551324"
+    },
+    {
+      "name": "4_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551294"
+    },
+    {
+      "name": "7_brakes_CAN.log",
+      "size": 1153910,
+      "download_url": "https://ndownloader.figshare.com/files/54551369"
+    },
+    {
+      "name": "7_brakes_GPS.log",
+      "size": 4455,
+      "download_url": "https://ndownloader.figshare.com/files/54551315"
+    },
+    {
+      "name": "7_brakes_meta.json",
+      "size": 587,
+      "download_url": "https://ndownloader.figshare.com/files/54551348"
+    },
+    {
+      "name": "7_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551342"
+    },
+    {
+      "name": "7_indicator_meta.json",
+      "size": 619,
+      "download_url": "https://ndownloader.figshare.com/files/54551357"
+    },
+    {
+      "name": "7_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551330"
+    },
+    {
+      "name": "7_indicator_CAN.log",
+      "size": 10439378,
+      "download_url": "https://ndownloader.figshare.com/files/54551633"
+    },
+    {
+      "name": "7_indicator_GPS.log",
+      "size": 8085,
+      "download_url": "https://ndownloader.figshare.com/files/54551354"
+    },
+    {
+      "name": "7_steering_GPS.log",
+      "size": 8085,
+      "download_url": "https://ndownloader.figshare.com/files/54551516"
+    },
+    {
+      "name": "7_steering_CAN.log",
+      "size": 10429672,
+      "download_url": "https://ndownloader.figshare.com/files/54551666"
+    },
+    {
+      "name": "7_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551477"
+    },
+    {
+      "name": "7_steering_meta.json",
+      "size": 631,
+      "download_url": "https://ndownloader.figshare.com/files/54551465"
+    },
+    {
+      "name": "7_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551480"
+    },
+    {
+      "name": "7_lights_meta.json",
+      "size": 630,
+      "download_url": "https://ndownloader.figshare.com/files/54551528"
+    },
+    {
+      "name": "7_lights_CAN.log",
+      "size": 1794874,
+      "download_url": "https://ndownloader.figshare.com/files/54551603"
+    },
+    {
+      "name": "7_lights_GPS.log",
+      "size": 6875,
+      "download_url": "https://ndownloader.figshare.com/files/54551468"
+    },
+    {
+      "name": "7_driving_GPS.log",
+      "size": 162303,
+      "download_url": "https://ndownloader.figshare.com/files/54551486"
+    },
+    {
+      "name": "7_driving_CAN.log",
+      "size": 211106834,
+      "download_url": "https://ndownloader.figshare.com/files/54552014"
+    },
+    {
+      "name": "7_driving_CAN_continuous.log",
+      "size": 154757202,
+      "download_url": "https://ndownloader.figshare.com/files/54551987"
+    },
+    {
+      "name": "7_driving_meta.json",
+      "size": 584,
+      "download_url": "https://ndownloader.figshare.com/files/54551561"
+    },
+    {
+      "name": "7_gears_meta.json",
+      "size": 613,
+      "download_url": "https://ndownloader.figshare.com/files/54551543"
+    },
+    {
+      "name": "7_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551495"
+    },
+    {
+      "name": "7_gears_CAN.log",
+      "size": 10441172,
+      "download_url": "https://ndownloader.figshare.com/files/54551729"
+    },
+    {
+      "name": "7_gears_GPS.log",
+      "size": 8085,
+      "download_url": "https://ndownloader.figshare.com/files/54551531"
+    },
+    {
+      "name": "7_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551549"
+    },
+    {
+      "name": "7_engine_meta.json",
+      "size": 587,
+      "download_url": "https://ndownloader.figshare.com/files/54551573"
+    },
+    {
+      "name": "7_engine_GPS.log",
+      "size": 17380,
+      "download_url": "https://ndownloader.figshare.com/files/54551618"
+    },
+    {
+      "name": "7_engine_CAN.log",
+      "size": 21606798,
+      "download_url": "https://ndownloader.figshare.com/files/54551882"
+    },
+    {
+      "name": "10_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54551564"
+    },
+    {
+      "name": "10_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551576"
+    },
+    {
+      "name": "10_brakes_CAN.log",
+      "size": 6993648,
+      "download_url": "https://ndownloader.figshare.com/files/54551483"
+    },
+    {
+      "name": "10_brakes_meta.json",
+      "size": 585,
+      "download_url": "https://ndownloader.figshare.com/files/54551612"
+    },
+    {
+      "name": "10_indicator_CAN.log",
+      "size": 12712060,
+      "download_url": "https://ndownloader.figshare.com/files/54551840"
+    },
+    {
+      "name": "10_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551621"
+    },
+    {
+      "name": "10_indicator_meta.json",
+      "size": 617,
+      "download_url": "https://ndownloader.figshare.com/files/54551546"
+    },
+    {
+      "name": "10_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551507"
+    },
+    {
+      "name": "10_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551579"
+    },
+    {
+      "name": "10_steering_meta.json",
+      "size": 629,
+      "download_url": "https://ndownloader.figshare.com/files/54551570"
+    },
+    {
+      "name": "10_steering_CAN.log",
+      "size": 12688030,
+      "download_url": "https://ndownloader.figshare.com/files/54551843"
+    },
+    {
+      "name": "10_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551525"
+    },
+    {
+      "name": "10_lights_meta.json",
+      "size": 628,
+      "download_url": "https://ndownloader.figshare.com/files/54551597"
+    },
+    {
+      "name": "10_lights_CAN.log",
+      "size": 10809896,
+      "download_url": "https://ndownloader.figshare.com/files/54551744"
+    },
+    {
+      "name": "10_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551606"
+    },
+    {
+      "name": "10_lights_GPS.log",
+      "size": 6642,
+      "download_url": "https://ndownloader.figshare.com/files/54551582"
+    },
+    {
+      "name": "10_gearsm_meta.json",
+      "size": 640,
+      "download_url": "https://ndownloader.figshare.com/files/54551555"
+    },
+    {
+      "name": "10_gearsm_CAN.log",
+      "size": 12688210,
+      "download_url": "https://ndownloader.figshare.com/files/54551846"
+    },
+    {
+      "name": "10_gearsm_annot.log",
+      "size": 327,
+      "download_url": "https://ndownloader.figshare.com/files/54551567"
+    },
+    {
+      "name": "10_gearsm_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551591"
+    },
+    {
+      "name": "10_driving_CAN_continuous.log",
+      "size": 145635778,
+      "download_url": "https://ndownloader.figshare.com/files/54551993"
+    },
+    {
+      "name": "10_driving_meta.json",
+      "size": 582,
+      "download_url": "https://ndownloader.figshare.com/files/54551366"
+    },
+    {
+      "name": "10_driving_CAN.log",
+      "size": 145637522,
+      "download_url": "https://ndownloader.figshare.com/files/54551996"
+    },
+    {
+      "name": "10_driving_GPS.log",
+      "size": 91044,
+      "download_url": "https://ndownloader.figshare.com/files/54551378"
+    },
+    {
+      "name": "10_engine_CAN.log",
+      "size": 27295876,
+      "download_url": "https://ndownloader.figshare.com/files/54551909"
+    },
+    {
+      "name": "10_engine_meta.json",
+      "size": 585,
+      "download_url": "https://ndownloader.figshare.com/files/54551312"
+    },
+    {
+      "name": "10_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551336"
+    },
+    {
+      "name": "10_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551360"
+    },
+    {
+      "name": "1_brakes_CAN.log",
+      "size": 8359774,
+      "download_url": "https://ndownloader.figshare.com/files/54551747"
+    },
+    {
+      "name": "1_brakes_GPS.log",
+      "size": 4266,
+      "download_url": "https://ndownloader.figshare.com/files/54551333"
+    },
+    {
+      "name": "1_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551375"
+    },
+    {
+      "name": "1_brakes_meta.json",
+      "size": 581,
+      "download_url": "https://ndownloader.figshare.com/files/54551381"
+    },
+    {
+      "name": "1_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551345"
+    },
+    {
+      "name": "1_indicator_meta.json",
+      "size": 613,
+      "download_url": "https://ndownloader.figshare.com/files/54551339"
+    },
+    {
+      "name": "1_indicator_CAN.log",
+      "size": 15185132,
+      "download_url": "https://ndownloader.figshare.com/files/54551867"
+    },
+    {
+      "name": "1_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551387"
+    },
+    {
+      "name": "1_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551408"
+    },
+    {
+      "name": "1_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551399"
+    },
+    {
+      "name": "1_steering_meta.json",
+      "size": 625,
+      "download_url": "https://ndownloader.figshare.com/files/54551384"
+    },
+    {
+      "name": "1_steering_CAN.log",
+      "size": 15180876,
+      "download_url": "https://ndownloader.figshare.com/files/54551870"
+    },
+    {
+      "name": "1_lights_GPS.log",
+      "size": 6750,
+      "download_url": "https://ndownloader.figshare.com/files/54551351"
+    },
+    {
+      "name": "1_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551393"
+    },
+    {
+      "name": "1_lights_meta.json",
+      "size": 624,
+      "download_url": "https://ndownloader.figshare.com/files/54551405"
+    },
+    {
+      "name": "1_lights_CAN.log",
+      "size": 12906898,
+      "download_url": "https://ndownloader.figshare.com/files/54551858"
+    },
+    {
+      "name": "1_driving_GPS.log",
+      "size": 86617,
+      "download_url": "https://ndownloader.figshare.com/files/54551414"
+    },
+    {
+      "name": "1_driving_meta.json",
+      "size": 578,
+      "download_url": "https://ndownloader.figshare.com/files/54551450"
+    },
+    {
+      "name": "1_driving_CAN_continuous.log",
+      "size": 165475694,
+      "download_url": "https://ndownloader.figshare.com/files/54552005"
+    },
+    {
+      "name": "1_driving_CAN.log",
+      "size": 165476436,
+      "download_url": "https://ndownloader.figshare.com/files/54552008"
+    },
+    {
+      "name": "1_gears_meta.json",
+      "size": 607,
+      "download_url": "https://ndownloader.figshare.com/files/54551441"
+    },
+    {
+      "name": "1_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551420"
+    },
+    {
+      "name": "1_gears_CAN.log",
+      "size": 15208336,
+      "download_url": "https://ndownloader.figshare.com/files/54551885"
+    },
+    {
+      "name": "1_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551426"
+    },
+    {
+      "name": "1_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551423"
+    },
+    {
+      "name": "1_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551456"
+    },
+    {
+      "name": "1_engine_meta.json",
+      "size": 581,
+      "download_url": "https://ndownloader.figshare.com/files/54551435"
+    },
+    {
+      "name": "1_engine_CAN.log",
+      "size": 32634708,
+      "download_url": "https://ndownloader.figshare.com/files/54551957"
+    },
+    {
+      "name": "8_brakes_GPS.log",
+      "size": 4266,
+      "download_url": "https://ndownloader.figshare.com/files/54551438"
+    },
+    {
+      "name": "8_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551459"
+    },
+    {
+      "name": "8_brakes_meta.json",
+      "size": 587,
+      "download_url": "https://ndownloader.figshare.com/files/54551447"
+    },
+    {
+      "name": "8_brakes_CAN.log",
+      "size": 6470820,
+      "download_url": "https://ndownloader.figshare.com/files/54551759"
+    },
+    {
+      "name": "8_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551489"
+    },
+    {
+      "name": "8_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551474"
+    },
+    {
+      "name": "8_indicator_meta.json",
+      "size": 619,
+      "download_url": "https://ndownloader.figshare.com/files/54551492"
+    },
+    {
+      "name": "8_indicator_CAN.log",
+      "size": 11744398,
+      "download_url": "https://ndownloader.figshare.com/files/54551861"
+    },
+    {
+      "name": "8_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551462"
+    },
+    {
+      "name": "8_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551504"
+    },
+    {
+      "name": "8_steering_CAN.log",
+      "size": 11699778,
+      "download_url": "https://ndownloader.figshare.com/files/54551864"
+    },
+    {
+      "name": "8_steering_meta.json",
+      "size": 631,
+      "download_url": "https://ndownloader.figshare.com/files/54551540"
+    },
+    {
+      "name": "8_lights_CAN.log",
+      "size": 9972524,
+      "download_url": "https://ndownloader.figshare.com/files/54551855"
+    },
+    {
+      "name": "8_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551624"
+    },
+    {
+      "name": "8_lights_meta.json",
+      "size": 630,
+      "download_url": "https://ndownloader.figshare.com/files/54551630"
+    },
+    {
+      "name": "8_lights_GPS.log",
+      "size": 6750,
+      "download_url": "https://ndownloader.figshare.com/files/54551636"
+    },
+    {
+      "name": "8_driving_meta.json",
+      "size": 584,
+      "download_url": "https://ndownloader.figshare.com/files/54551639"
+    },
+    {
+      "name": "8_driving_CAN_continuous.log",
+      "size": 248693940,
+      "download_url": "https://ndownloader.figshare.com/files/54552020"
+    },
+    {
+      "name": "8_driving_GPS.log",
+      "size": 169182,
+      "download_url": "https://ndownloader.figshare.com/files/54551654"
+    },
+    {
+      "name": "8_driving_CAN.log",
+      "size": 249358272,
+      "download_url": "https://ndownloader.figshare.com/files/54552023"
+    },
+    {
+      "name": "8_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551651"
+    },
+    {
+      "name": "8_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551642"
+    },
+    {
+      "name": "8_gears_meta.json",
+      "size": 613,
+      "download_url": "https://ndownloader.figshare.com/files/54551663"
+    },
+    {
+      "name": "8_gears_CAN.log",
+      "size": 11700606,
+      "download_url": "https://ndownloader.figshare.com/files/54551879"
+    },
+    {
+      "name": "8_engine_CAN.log",
+      "size": 25191394,
+      "download_url": "https://ndownloader.figshare.com/files/54551948"
+    },
+    {
+      "name": "8_engine_meta.json",
+      "size": 587,
+      "download_url": "https://ndownloader.figshare.com/files/54551660"
+    },
+    {
+      "name": "8_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551684"
+    },
+    {
+      "name": "8_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551669"
+    },
+    {
+      "name": "6_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551702"
+    },
+    {
+      "name": "6_brakes_CAN.log",
+      "size": 4155150,
+      "download_url": "https://ndownloader.figshare.com/files/54551786"
+    },
+    {
+      "name": "6_brakes_meta.json",
+      "size": 583,
+      "download_url": "https://ndownloader.figshare.com/files/54551690"
+    },
+    {
+      "name": "6_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54551696"
+    },
+    {
+      "name": "6_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551675"
+    },
+    {
+      "name": "6_indicator_CAN.log",
+      "size": 7556770,
+      "download_url": "https://ndownloader.figshare.com/files/54551852"
+    },
+    {
+      "name": "6_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551687"
+    },
+    {
+      "name": "6_indicator_meta.json",
+      "size": 615,
+      "download_url": "https://ndownloader.figshare.com/files/54551681"
+    },
+    {
+      "name": "6_lights_CAN.log",
+      "size": 6426742,
+      "download_url": "https://ndownloader.figshare.com/files/54551849"
+    },
+    {
+      "name": "6_lights_GPS.log",
+      "size": 6750,
+      "download_url": "https://ndownloader.figshare.com/files/54551699"
+    },
+    {
+      "name": "6_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551732"
+    },
+    {
+      "name": "6_lights_meta.json",
+      "size": 626,
+      "download_url": "https://ndownloader.figshare.com/files/54551726"
+    },
+    {
+      "name": "6_driving_GPS.log",
+      "size": 128196,
+      "download_url": "https://ndownloader.figshare.com/files/54551678"
+    },
+    {
+      "name": "6_driving_CAN_continuous.log",
+      "size": 74603704,
+      "download_url": "https://ndownloader.figshare.com/files/54551981"
+    },
+    {
+      "name": "6_driving_CAN.log",
+      "size": 122146750,
+      "download_url": "https://ndownloader.figshare.com/files/54551999"
+    },
+    {
+      "name": "6_driving_meta.json",
+      "size": 580,
+      "download_url": "https://ndownloader.figshare.com/files/54551735"
+    },
+    {
+      "name": "6_engine_meta.json",
+      "size": 583,
+      "download_url": "https://ndownloader.figshare.com/files/54551711"
+    },
+    {
+      "name": "6_engine_CAN.log",
+      "size": 15610706,
+      "download_url": "https://ndownloader.figshare.com/files/54551888"
+    },
+    {
+      "name": "6_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551756"
+    },
+    {
+      "name": "5_brakes_annot.log",
+      "size": 165,
+      "download_url": "https://ndownloader.figshare.com/files/54551741"
+    },
+    {
+      "name": "5_brakes_CAN.log",
+      "size": 8382488,
+      "download_url": "https://ndownloader.figshare.com/files/54551873"
+    },
+    {
+      "name": "5_brakes_meta.json",
+      "size": 584,
+      "download_url": "https://ndownloader.figshare.com/files/54551762"
+    },
+    {
+      "name": "5_brakes_GPS.log",
+      "size": 4374,
+      "download_url": "https://ndownloader.figshare.com/files/54551753"
+    },
+    {
+      "name": "5_indicator_CAN.log",
+      "size": 15237326,
+      "download_url": "https://ndownloader.figshare.com/files/54551894"
+    },
+    {
+      "name": "5_indicator_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551771"
+    },
+    {
+      "name": "5_indicator_annot.log",
+      "size": 390,
+      "download_url": "https://ndownloader.figshare.com/files/54551768"
+    },
+    {
+      "name": "5_indicator_meta.json",
+      "size": 616,
+      "download_url": "https://ndownloader.figshare.com/files/54551774"
+    },
+    {
+      "name": "5_steering_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551780"
+    },
+    {
+      "name": "5_steering_meta.json",
+      "size": 628,
+      "download_url": "https://ndownloader.figshare.com/files/54551777"
+    },
+    {
+      "name": "5_steering_annot.log",
+      "size": 324,
+      "download_url": "https://ndownloader.figshare.com/files/54551783"
+    },
+    {
+      "name": "5_steering_CAN.log",
+      "size": 15272712,
+      "download_url": "https://ndownloader.figshare.com/files/54551897"
+    },
+    {
+      "name": "5_lights_annot.log",
+      "size": 227,
+      "download_url": "https://ndownloader.figshare.com/files/54551792"
+    },
+    {
+      "name": "5_lights_CAN.log",
+      "size": 12955002,
+      "download_url": "https://ndownloader.figshare.com/files/54551891"
+    },
+    {
+      "name": "5_lights_GPS.log",
+      "size": 6696,
+      "download_url": "https://ndownloader.figshare.com/files/54551798"
+    },
+    {
+      "name": "5_lights_meta.json",
+      "size": 627,
+      "download_url": "https://ndownloader.figshare.com/files/54551810"
+    },
+    {
+      "name": "5_driving_GPS.log",
+      "size": 127008,
+      "download_url": "https://ndownloader.figshare.com/files/54551807"
+    },
+    {
+      "name": "5_driving_CAN_continuous.log",
+      "size": 152503950,
+      "download_url": "https://ndownloader.figshare.com/files/54552017"
+    },
+    {
+      "name": "5_driving_CAN.log",
+      "size": 244051282,
+      "download_url": "https://ndownloader.figshare.com/files/54552026"
+    },
+    {
+      "name": "5_driving_meta.json",
+      "size": 581,
+      "download_url": "https://ndownloader.figshare.com/files/54551801"
+    },
+    {
+      "name": "5_gears_annot.log",
+      "size": 314,
+      "download_url": "https://ndownloader.figshare.com/files/54551813"
+    },
+    {
+      "name": "5_gears_meta.json",
+      "size": 610,
+      "download_url": "https://ndownloader.figshare.com/files/54551819"
+    },
+    {
+      "name": "5_gears_GPS.log",
+      "size": 7938,
+      "download_url": "https://ndownloader.figshare.com/files/54551816"
+    },
+    {
+      "name": "5_gears_CAN.log",
+      "size": 15264132,
+      "download_url": "https://ndownloader.figshare.com/files/54551906"
+    },
+    {
+      "name": "5_engine_GPS.log",
+      "size": 17064,
+      "download_url": "https://ndownloader.figshare.com/files/54551828"
+    },
+    {
+      "name": "5_engine_meta.json",
+      "size": 584,
+      "download_url": "https://ndownloader.figshare.com/files/54551831"
+    },
+    {
+      "name": "5_engine_annot.log",
+      "size": 21,
+      "download_url": "https://ndownloader.figshare.com/files/54551834"
+    },
+    {
+      "name": "5_engine_CAN.log",
+      "size": 32798610,
+      "download_url": "https://ndownloader.figshare.com/files/54551960"
+    },
+    {
+      "name": "2_brakes_cabin.mp4",
+      "size": 8157372,
+      "download_url": "https://ndownloader.figshare.com/files/54552083"
+    },
+    {
+      "name": "2_brakes_dashboard.mp4",
+      "size": 6980948,
+      "download_url": "https://ndownloader.figshare.com/files/54552080"
+    },
+    {
+      "name": "2_indicator_dashboard.mp4",
+      "size": 12850027,
+      "download_url": "https://ndownloader.figshare.com/files/54552116"
+    },
+    {
+      "name": "2_indicator_cabin.mp4",
+      "size": 14935467,
+      "download_url": "https://ndownloader.figshare.com/files/54552140"
+    },
+    {
+      "name": "2_steering_dashboard.mp4",
+      "size": 10343632,
+      "download_url": "https://ndownloader.figshare.com/files/54552098"
+    },
+    {
+      "name": "2_steering_cabin.mp4",
+      "size": 10652641,
+      "download_url": "https://ndownloader.figshare.com/files/54552101"
+    },
+    {
+      "name": "2_lights_cabin.mp4",
+      "size": 13269108,
+      "download_url": "https://ndownloader.figshare.com/files/54552134"
+    },
+    {
+      "name": "2_lights_dashboard.mp4",
+      "size": 10660192,
+      "download_url": "https://ndownloader.figshare.com/files/54552107"
+    },
+    {
+      "name": "2_driving_dashboard_pt2.mp4",
+      "size": 152928246,
+      "download_url": "https://ndownloader.figshare.com/files/54552932"
+    },
+    {
+      "name": "2_driving_cabin_pt1.mp4",
+      "size": 346766725,
+      "download_url": "https://ndownloader.figshare.com/files/54552992"
+    },
+    {
+      "name": "2_driving_dashboard_pt1.mp4",
+      "size": 253867265,
+      "download_url": "https://ndownloader.figshare.com/files/54552983"
+    },
+    {
+      "name": "2_driving_cabin_pt2.mp4",
+      "size": 200710635,
+      "download_url": "https://ndownloader.figshare.com/files/54552971"
+    },
+    {
+      "name": "2_driving_dashboard_pt3.mp4",
+      "size": 116152362,
+      "download_url": "https://ndownloader.figshare.com/files/54552926"
+    },
+    {
+      "name": "2_driving_cabin_pt3.mp4",
+      "size": 162704324,
+      "download_url": "https://ndownloader.figshare.com/files/54552938"
+    },
+    {
+      "name": "2_gears_dashboard.mp4",
+      "size": 11884851,
+      "download_url": "https://ndownloader.figshare.com/files/54552122"
+    },
+    {
+      "name": "2_gears_cabin.mp4",
+      "size": 15973176,
+      "download_url": "https://ndownloader.figshare.com/files/54552164"
+    },
+    {
+      "name": "2_engine_cabin.mp4",
+      "size": 33599546,
+      "download_url": "https://ndownloader.figshare.com/files/54552530"
+    },
+    {
+      "name": "2_engine_dashboard.mp4",
+      "size": 29835719,
+      "download_url": "https://ndownloader.figshare.com/files/54552473"
+    },
+    {
+      "name": "3_brakes_dashboard.mp4",
+      "size": 9519552,
+      "download_url": "https://ndownloader.figshare.com/files/54552113"
+    },
+    {
+      "name": "3_brakes_cabin.mp4",
+      "size": 9338174,
+      "download_url": "https://ndownloader.figshare.com/files/54552104"
+    },
+    {
+      "name": "3_indicator_cabin.mp4",
+      "size": 17163684,
+      "download_url": "https://ndownloader.figshare.com/files/54552221"
+    },
+    {
+      "name": "3_indicator_dashboard.mp4",
+      "size": 16156107,
+      "download_url": "https://ndownloader.figshare.com/files/54552188"
+    },
+    {
+      "name": "3_steering_cabin.mp4",
+      "size": 21693154,
+      "download_url": "https://ndownloader.figshare.com/files/54552377"
+    },
+    {
+      "name": "3_steering_dashboard.mp4",
+      "size": 19204287,
+      "download_url": "https://ndownloader.figshare.com/files/54552350"
+    },
+    {
+      "name": "3_lights_dashboard.mp4",
+      "size": 14525971,
+      "download_url": "https://ndownloader.figshare.com/files/54552152"
+    },
+    {
+      "name": "3_lights_cabin.mp4",
+      "size": 14190996,
+      "download_url": "https://ndownloader.figshare.com/files/54552149"
+    },
+    {
+      "name": "3_driving_dashboard.mp4",
+      "size": 151863079,
+      "download_url": "https://ndownloader.figshare.com/files/54552935"
+    },
+    {
+      "name": "3_driving_cabin.mp4",
+      "size": 216353968,
+      "download_url": "https://ndownloader.figshare.com/files/54552980"
+    },
+    {
+      "name": "3_gears_cabin.mp4",
+      "size": 18029292,
+      "download_url": "https://ndownloader.figshare.com/files/54552326"
+    },
+    {
+      "name": "3_gears_dashboard.mp4",
+      "size": 17414202,
+      "download_url": "https://ndownloader.figshare.com/files/54552290"
+    },
+    {
+      "name": "3_engine_cabin.mp4",
+      "size": 43071328,
+      "download_url": "https://ndownloader.figshare.com/files/54552884"
+    },
+    {
+      "name": "3_engine_dashboard.mp4",
+      "size": 36544190,
+      "download_url": "https://ndownloader.figshare.com/files/54552842"
+    },
+    {
+      "name": "9_brakes_cabin.mp4",
+      "size": 6485187,
+      "download_url": "https://ndownloader.figshare.com/files/54552092"
+    },
+    {
+      "name": "9_brakes_dashboard.mp4",
+      "size": 8083119,
+      "download_url": "https://ndownloader.figshare.com/files/54552110"
+    },
+    {
+      "name": "9_indicator_cabin.mp4",
+      "size": 12755940,
+      "download_url": "https://ndownloader.figshare.com/files/54552143"
+    },
+    {
+      "name": "9_indicator_dashboard.mp4",
+      "size": 16960709,
+      "download_url": "https://ndownloader.figshare.com/files/54552302"
+    },
+    {
+      "name": "9_steering_dashboard.mp4",
+      "size": 20011957,
+      "download_url": "https://ndownloader.figshare.com/files/54552368"
+    },
+    {
+      "name": "9_steering_cabin.mp4",
+      "size": 27562613,
+      "download_url": "https://ndownloader.figshare.com/files/54552470"
+    },
+    {
+      "name": "9_lights_cabin.mp4",
+      "size": 9991355,
+      "download_url": "https://ndownloader.figshare.com/files/54552128"
+    },
+    {
+      "name": "9_lights_dashboard.mp4",
+      "size": 12657032,
+      "download_url": "https://ndownloader.figshare.com/files/54552146"
+    },
+    {
+      "name": "9_driving_cabin.mp4",
+      "size": 390267248,
+      "download_url": "https://ndownloader.figshare.com/files/54552998"
+    },
+    {
+      "name": "9_driving_dashboard.mp4",
+      "size": 335263364,
+      "download_url": "https://ndownloader.figshare.com/files/54552989"
+    },
+    {
+      "name": "9_gears_dashboard.mp4",
+      "size": 15441858,
+      "download_url": "https://ndownloader.figshare.com/files/54552254"
+    },
+    {
+      "name": "9_gears_cabin.mp4",
+      "size": 25618456,
+      "download_url": "https://ndownloader.figshare.com/files/54552443"
+    },
+    {
+      "name": "9_engine_cabin.mp4",
+      "size": 41478788,
+      "download_url": "https://ndownloader.figshare.com/files/54552887"
+    },
+    {
+      "name": "9_engine_dashboard.mp4",
+      "size": 32490404,
+      "download_url": "https://ndownloader.figshare.com/files/54552671"
+    },
+    {
+      "name": "4_brakes_cabin.mp4",
+      "size": 9312549,
+      "download_url": "https://ndownloader.figshare.com/files/54552131"
+    },
+    {
+      "name": "4_brakes_dashboard.mp4",
+      "size": 8562745,
+      "download_url": "https://ndownloader.figshare.com/files/54552125"
+    },
+    {
+      "name": "4_indicator_cabin.mp4",
+      "size": 16755780,
+      "download_url": "https://ndownloader.figshare.com/files/54552353"
+    },
+    {
+      "name": "4_indicator_dashboard.mp4",
+      "size": 15614913,
+      "download_url": "https://ndownloader.figshare.com/files/54552311"
+    },
+    {
+      "name": "4_steering_dashboard.mp4",
+      "size": 17189580,
+      "download_url": "https://ndownloader.figshare.com/files/54552356"
+    },
+    {
+      "name": "4_steering_cabin.mp4",
+      "size": 25294511,
+      "download_url": "https://ndownloader.figshare.com/files/54552452"
+    },
+    {
+      "name": "4_lights_cabin.mp4",
+      "size": 13908798,
+      "download_url": "https://ndownloader.figshare.com/files/54552257"
+    },
+    {
+      "name": "4_lights_dashboard.mp4",
+      "size": 13512619,
+      "download_url": "https://ndownloader.figshare.com/files/54552233"
+    },
+    {
+      "name": "4_driving_dashboard.mp4",
+      "size": 174602329,
+      "download_url": "https://ndownloader.figshare.com/files/54552959"
+    },
+    {
+      "name": "4_driving_cabin.mp4",
+      "size": 190338249,
+      "download_url": "https://ndownloader.figshare.com/files/54552974"
+    },
+    {
+      "name": "4_gears_cabin.mp4",
+      "size": 22644590,
+      "download_url": "https://ndownloader.figshare.com/files/54552425"
+    },
+    {
+      "name": "4_gears_dashboard.mp4",
+      "size": 16717938,
+      "download_url": "https://ndownloader.figshare.com/files/54552359"
+    },
+    {
+      "name": "4_engine_dashboard.mp4",
+      "size": 34873913,
+      "download_url": "https://ndownloader.figshare.com/files/54552866"
+    },
+    {
+      "name": "4_engine_cabin.mp4",
+      "size": 43842327,
+      "download_url": "https://ndownloader.figshare.com/files/54552893"
+    },
+    {
+      "name": "7_brakes_cabin.mp4",
+      "size": 11217632,
+      "download_url": "https://ndownloader.figshare.com/files/54552155"
+    },
+    {
+      "name": "7_brakes_dashboard.mp4",
+      "size": 6710761,
+      "download_url": "https://ndownloader.figshare.com/files/54552119"
+    },
+    {
+      "name": "7_indicator_dashboard.mp4",
+      "size": 14354554,
+      "download_url": "https://ndownloader.figshare.com/files/54552299"
+    },
+    {
+      "name": "7_indicator_cabin.mp4",
+      "size": 22815496,
+      "download_url": "https://ndownloader.figshare.com/files/54552437"
+    },
+    {
+      "name": "7_steering_cabin.mp4",
+      "size": 23080716,
+      "download_url": "https://ndownloader.figshare.com/files/54552440"
+    },
+    {
+      "name": "7_steering_dashboard.mp4",
+      "size": 18074151,
+      "download_url": "https://ndownloader.figshare.com/files/54552386"
+    },
+    {
+      "name": "7_lights_dashboard.mp4",
+      "size": 11256898,
+      "download_url": "https://ndownloader.figshare.com/files/54552176"
+    },
+    {
+      "name": "7_lights_cabin.mp4",
+      "size": 16959632,
+      "download_url": "https://ndownloader.figshare.com/files/54552365"
+    },
+    {
+      "name": "7_driving_cabin.mp4",
+      "size": 678458514,
+      "download_url": "https://ndownloader.figshare.com/files/54553019"
+    },
+    {
+      "name": "7_driving_dashboard.mp4",
+      "size": 439979953,
+      "download_url": "https://ndownloader.figshare.com/files/54553007"
+    },
+    {
+      "name": "7_gears_cabin.mp4",
+      "size": 21202212,
+      "download_url": "https://ndownloader.figshare.com/files/54552422"
+    },
+    {
+      "name": "7_gears_dashboard.mp4",
+      "size": 14491899,
+      "download_url": "https://ndownloader.figshare.com/files/54552347"
+    },
+    {
+      "name": "7_engine_dashboard.mp4",
+      "size": 29016478,
+      "download_url": "https://ndownloader.figshare.com/files/54552554"
+    },
+    {
+      "name": "7_engine_cabin.mp4",
+      "size": 46758414,
+      "download_url": "https://ndownloader.figshare.com/files/54552911"
+    },
+    {
+      "name": "10_brakes_cabin.mp4",
+      "size": 13102097,
+      "download_url": "https://ndownloader.figshare.com/files/54552296"
+    },
+    {
+      "name": "10_brakes_dashboard.mp4",
+      "size": 6861441,
+      "download_url": "https://ndownloader.figshare.com/files/54552137"
+    },
+    {
+      "name": "10_indicator_cabin.mp4",
+      "size": 19611400,
+      "download_url": "https://ndownloader.figshare.com/files/54552404"
+    },
+    {
+      "name": "10_indicator_dashboard.mp4",
+      "size": 11970112,
+      "download_url": "https://ndownloader.figshare.com/files/54552263"
+    },
+    {
+      "name": "10_steering_cabin.mp4",
+      "size": 28435863,
+      "download_url": "https://ndownloader.figshare.com/files/54552536"
+    },
+    {
+      "name": "10_steering_dashboard.mp4",
+      "size": 13112350,
+      "download_url": "https://ndownloader.figshare.com/files/54552335"
+    },
+    {
+      "name": "10_lights_dashboard.mp4",
+      "size": 10157849,
+      "download_url": "https://ndownloader.figshare.com/files/54552197"
+    },
+    {
+      "name": "10_lights_cabin.mp4",
+      "size": 16656040,
+      "download_url": "https://ndownloader.figshare.com/files/54552389"
+    },
+    {
+      "name": "10_gearsm_dashboard.mp4",
+      "size": 10648883,
+      "download_url": "https://ndownloader.figshare.com/files/54552248"
+    },
+    {
+      "name": "10_gearsm_cabin.mp4",
+      "size": 25964501,
+      "download_url": "https://ndownloader.figshare.com/files/54552491"
+    },
+    {
+      "name": "10_driving_cabin.mp4",
+      "size": 356100915,
+      "download_url": "https://ndownloader.figshare.com/files/54552995"
+    },
+    {
+      "name": "10_driving_dashboard.mp4",
+      "size": 166579168,
+      "download_url": "https://ndownloader.figshare.com/files/54552965"
+    },
+    {
+      "name": "10_engine_dashboard.mp4",
+      "size": 23234101,
+      "download_url": "https://ndownloader.figshare.com/files/54552467"
+    },
+    {
+      "name": "10_engine_cabin.mp4",
+      "size": 51430670,
+      "download_url": "https://ndownloader.figshare.com/files/54552914"
+    },
+    {
+      "name": "1_brakes_dashboard.mp4",
+      "size": 10015005,
+      "download_url": "https://ndownloader.figshare.com/files/54552251"
+    },
+    {
+      "name": "1_brakes_cabin.mp4",
+      "size": 11839142,
+      "download_url": "https://ndownloader.figshare.com/files/54552320"
+    },
+    {
+      "name": "1_indicator_cabin.mp4",
+      "size": 22292906,
+      "download_url": "https://ndownloader.figshare.com/files/54552455"
+    },
+    {
+      "name": "1_indicator_dashboard.mp4",
+      "size": 18455254,
+      "download_url": "https://ndownloader.figshare.com/files/54552413"
+    },
+    {
+      "name": "1_steering_dashboard.mp4",
+      "size": 19037829,
+      "download_url": "https://ndownloader.figshare.com/files/54552428"
+    },
+    {
+      "name": "1_steering_cabin.mp4",
+      "size": 28145573,
+      "download_url": "https://ndownloader.figshare.com/files/54552695"
+    },
+    {
+      "name": "1_lights_dashboard.mp4",
+      "size": 14742217,
+      "download_url": "https://ndownloader.figshare.com/files/54552374"
+    },
+    {
+      "name": "1_lights_cabin.mp4",
+      "size": 18312718,
+      "download_url": "https://ndownloader.figshare.com/files/54552419"
+    },
+    {
+      "name": "1_driving_dashboard.mp4",
+      "size": 162748247,
+      "download_url": "https://ndownloader.figshare.com/files/54552956"
+    },
+    {
+      "name": "1_driving_cabin.mp4",
+      "size": 289415998,
+      "download_url": "https://ndownloader.figshare.com/files/54552986"
+    },
+    {
+      "name": "1_gears_dashboard.mp4",
+      "size": 16440947,
+      "download_url": "https://ndownloader.figshare.com/files/54552392"
+    },
+    {
+      "name": "1_gears_cabin.mp4",
+      "size": 25665105,
+      "download_url": "https://ndownloader.figshare.com/files/54552497"
+    },
+    {
+      "name": "1_engine_dashboard.mp4",
+      "size": 37686937,
+      "download_url": "https://ndownloader.figshare.com/files/54552896"
+    },
+    {
+      "name": "1_engine_cabin.mp4",
+      "size": 49760693,
+      "download_url": "https://ndownloader.figshare.com/files/54552917"
+    },
+    {
+      "name": "8_brakes_dashboard.mp4",
+      "size": 10229201,
+      "download_url": "https://ndownloader.figshare.com/files/54552323"
+    },
+    {
+      "name": "8_brakes_cabin.mp4",
+      "size": 9320840,
+      "download_url": "https://ndownloader.figshare.com/files/54552287"
+    },
+    {
+      "name": "8_indicator_cabin.mp4",
+      "size": 17831777,
+      "download_url": "https://ndownloader.figshare.com/files/54552434"
+    },
+    {
+      "name": "8_indicator_dashboard.mp4",
+      "size": 17223981,
+      "download_url": "https://ndownloader.figshare.com/files/54552410"
+    },
+    {
+      "name": "8_steering_dashboard.mp4",
+      "size": 22255988,
+      "download_url": "https://ndownloader.figshare.com/files/54552476"
+    },
+    {
+      "name": "8_steering_cabin.mp4",
+      "size": 20762445,
+      "download_url": "https://ndownloader.figshare.com/files/54552461"
+    },
+    {
+      "name": "8_lights_cabin.mp4",
+      "size": 13504180,
+      "download_url": "https://ndownloader.figshare.com/files/54552380"
+    },
+    {
+      "name": "8_lights_dashboard.mp4",
+      "size": 15520181,
+      "download_url": "https://ndownloader.figshare.com/files/54552398"
+    },
+    {
+      "name": "8_driving_cabin.mp4",
+      "size": 527378996,
+      "download_url": "https://ndownloader.figshare.com/files/54553016"
+    },
+    {
+      "name": "8_driving_dashboard.mp4",
+      "size": 466876009,
+      "download_url": "https://ndownloader.figshare.com/files/54553010"
+    },
+    {
+      "name": "8_gears_cabin.mp4",
+      "size": 17062336,
+      "download_url": "https://ndownloader.figshare.com/files/54552431"
+    },
+    {
+      "name": "8_gears_dashboard.mp4",
+      "size": 18797547,
+      "download_url": "https://ndownloader.figshare.com/files/54552446"
+    },
+    {
+      "name": "8_engine_dashboard.mp4",
+      "size": 39473357,
+      "download_url": "https://ndownloader.figshare.com/files/54552902"
+    },
+    {
+      "name": "8_engine_cabin.mp4",
+      "size": 37195711,
+      "download_url": "https://ndownloader.figshare.com/files/54552899"
+    },
+    {
+      "name": "6_brakes_dashboard.mp4",
+      "size": 8929462,
+      "download_url": "https://ndownloader.figshare.com/files/54552344"
+    },
+    {
+      "name": "6_brakes_cabin.mp4",
+      "size": 11681758,
+      "download_url": "https://ndownloader.figshare.com/files/54552371"
+    },
+    {
+      "name": "6_indicator_cabin.mp4",
+      "size": 23841724,
+      "download_url": "https://ndownloader.figshare.com/files/54552500"
+    },
+    {
+      "name": "6_indicator_dashboard.mp4",
+      "size": 19482729,
+      "download_url": "https://ndownloader.figshare.com/files/54552458"
+    },
+    {
+      "name": "6_lights_dashboard.mp4",
+      "size": 13976815,
+      "download_url": "https://ndownloader.figshare.com/files/54552401"
+    },
+    {
+      "name": "6_lights_cabin.mp4",
+      "size": 20897362,
+      "download_url": "https://ndownloader.figshare.com/files/54552479"
+    },
+    {
+      "name": "6_driving_dashboard.mp4",
+      "size": 351560544,
+      "download_url": "https://ndownloader.figshare.com/files/54553001"
+    },
+    {
+      "name": "6_driving_cabin.mp4",
+      "size": 581408771,
+      "download_url": "https://ndownloader.figshare.com/files/54553022"
+    },
+    {
+      "name": "6_engine_dashboard.mp4",
+      "size": 21657287,
+      "download_url": "https://ndownloader.figshare.com/files/54552485"
+    },
+    {
+      "name": "5_brakes_dashboard.mp4",
+      "size": 7814138,
+      "download_url": "https://ndownloader.figshare.com/files/54552341"
+    },
+    {
+      "name": "5_brakes_cabin.mp4",
+      "size": 11459206,
+      "download_url": "https://ndownloader.figshare.com/files/54552383"
+    },
+    {
+      "name": "5_indicator_cabin.mp4",
+      "size": 21386470,
+      "download_url": "https://ndownloader.figshare.com/files/54552488"
+    },
+    {
+      "name": "5_indicator_dashboard.mp4",
+      "size": 14351733,
+      "download_url": "https://ndownloader.figshare.com/files/54552407"
+    },
+    {
+      "name": "5_steering_cabin.mp4",
+      "size": 24325312,
+      "download_url": "https://ndownloader.figshare.com/files/54552674"
+    },
+    {
+      "name": "5_steering_dashboard.mp4",
+      "size": 17309754,
+      "download_url": "https://ndownloader.figshare.com/files/54552449"
+    },
+    {
+      "name": "5_lights_cabin.mp4",
+      "size": 18306591,
+      "download_url": "https://ndownloader.figshare.com/files/54552464"
+    },
+    {
+      "name": "5_lights_dashboard.mp4",
+      "size": 12261544,
+      "download_url": "https://ndownloader.figshare.com/files/54552395"
+    },
+    {
+      "name": "5_driving_dashboard.mp4",
+      "size": 348143873,
+      "download_url": "https://ndownloader.figshare.com/files/54553004"
+    },
+    {
+      "name": "5_driving_cabin.mp4",
+      "size": 452043253,
+      "download_url": "https://ndownloader.figshare.com/files/54553013"
+    },
+    {
+      "name": "5_gears_cabin.mp4",
+      "size": 23314324,
+      "download_url": "https://ndownloader.figshare.com/files/54552608"
+    },
+    {
+      "name": "5_gears_dashboard.mp4",
+      "size": 14315319,
+      "download_url": "https://ndownloader.figshare.com/files/54552416"
+    },
+    {
+      "name": "5_engine_dashboard.mp4",
+      "size": 31157937,
+      "download_url": "https://ndownloader.figshare.com/files/54552890"
+    },
+    {
+      "name": "5_engine_cabin.mp4",
+      "size": 58503743,
+      "download_url": "https://ndownloader.figshare.com/files/54552920"
+    },
+    {
+      "name": "interrupts.json",
+      "size": 1547,
+      "download_url": "https://ndownloader.figshare.com/files/54553526"
+    },
+    {
+      "name": "README.md",
+      "size": 4239,
+      "download_url": "https://ndownloader.figshare.com/files/54553535"
+    }
+  ],
+  "readme_url": "https://ndownloader.figshare.com/files/54553535",
+  "readme_sha256": "cb10348960e0a8d4ee66fc0dbd57a2005417ee63b097e988e83b7ce8c65e7398",
+  "camera_definition": "README: videos of steering wheel and dashboard. Paper Figure 4 visually inspected: driver upper body/interior and instrument cluster.",
+  "decision": "Excluded: no documented footwell video or forward road stream; no large media downloaded."
+}

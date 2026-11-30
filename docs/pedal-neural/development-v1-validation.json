@@ -1,0 +1,437 @@
+{
+  "scope": "image baseline diagnostics only; temporal/generalization gates NOT satisfied",
+  "split": "val",
+  "checkpoint_sha256": "143481dd2b37b75a56aa185f18a168813838ff117106f2434b84146e87c76c8a",
+  "manifest_sha256": "28f46e0e3a2ce60dd3820992f845f82f59ae5afc3d00b760eb6c63ff4d1b5bfe",
+  "state_threshold": 0.8,
+  "observable_threshold": 0.8,
+  "metrics": {
+    "known_count": 1,
+    "unknown_count": 20,
+    "missing_core_classes": [
+      "accelerator",
+      "brake"
+    ],
+    "coverage": 0.0,
+    "macro_f1": 0.0,
+    "per_class": {
+      "accelerator": {
+        "support": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "brake": {
+        "support": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "none": {
+        "support": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "null_recall": 1.0,
+    "confusion": {
+      "null -> null": 20,
+      "none -> null": 1
+    }
+  },
+  "groups": {
+    "bmw-e30-320i-foot-to-pedal": {
+      "known_count": 0,
+      "unknown_count": 20,
+      "missing_core_classes": [
+        "accelerator",
+        "brake",
+        "none"
+      ],
+      "coverage": null,
+      "macro_f1": 0.0,
+      "per_class": {
+        "accelerator": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brake": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "none": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "null_recall": 1.0,
+      "confusion": {
+        "null -> null": 20
+      }
+    },
+    "commons:2832282": {
+      "known_count": 1,
+      "unknown_count": 0,
+      "missing_core_classes": [
+        "accelerator",
+        "brake"
+      ],
+      "coverage": 0.0,
+      "macro_f1": 0.0,
+      "per_class": {
+        "accelerator": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "brake": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "none": {
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "null_recall": null,
+      "confusion": {
+        "none -> null": 1
+      }
+    }
+  },
+  "predictions": [
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0000.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.31610727310180664,
+        0.2938390374183655,
+        0.6288769245147705,
+        0.8066453337669373
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0001.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.15662769973278046,
+        0.324485719203949,
+        0.43046945333480835,
+        0.8585706353187561
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0002.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.2642506957054138,
+        0.339606910943985,
+        0.34078511595726013,
+        0.7830237746238708
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0003.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.1532813310623169,
+        0.33090826869010925,
+        0.4281998574733734,
+        0.8795677423477173
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0004.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.10366968810558319,
+        0.3862302899360657,
+        0.4981343150138855,
+        0.8864366412162781
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0005.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.19602973759174347,
+        0.4287465512752533,
+        0.5172114372253418,
+        0.8198865652084351
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0006.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.1961381584405899,
+        0.37030941247940063,
+        0.5518081188201904,
+        0.8371756672859192
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0007.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.18589477241039276,
+        0.3712247908115387,
+        0.5946643948554993,
+        0.843232274055481
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0008.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.22013022005558014,
+        0.3264618515968323,
+        0.39313486218452454,
+        0.7937426567077637
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0009.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.18346436321735382,
+        0.35790544748306274,
+        0.5328629612922668,
+        0.8323481678962708
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0010.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.13616879284381866,
+        0.30876392126083374,
+        0.4644772708415985,
+        0.8839878439903259
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0011.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.15226273238658905,
+        0.31197813153266907,
+        0.4854915142059326,
+        0.8850441575050354
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0012.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.2178492546081543,
+        0.2872369885444641,
+        0.36538374423980713,
+        0.8172540664672852
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0013.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.20441828668117523,
+        0.3194439709186554,
+        0.6141219735145569,
+        0.8609945774078369
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0014.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.18004851043224335,
+        0.36375701427459717,
+        0.45680588483810425,
+        0.8364797830581665
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0015.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.12587188184261322,
+        0.4054487943649292,
+        0.4724896550178528,
+        0.8771114349365234
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0016.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.10691922903060913,
+        0.44308122992515564,
+        0.5814922451972961,
+        0.8987450003623962
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0017.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.21272651851177216,
+        0.3588753044605255,
+        0.42378804087638855,
+        0.7945352792739868
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0018.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.19472956657409668,
+        0.33156657218933105,
+        0.4587871730327606,
+        0.8569408655166626
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/review/e30/0019.jpg",
+      "source_id": "youtube:FjNae11Y8y8",
+      "vehicle_group": "bmw-e30-320i-foot-to-pedal",
+      "label_basis": "visual operation estimate; not force measurement",
+      "truth": null,
+      "predicted": null,
+      "probabilities": [
+        0.17813152074813843,
+        0.29105594754219055,
+        0.44748950004577637,
+        0.8428676128387451
+      ]
+    },
+    {
+      "image": "../../out/pedal-neural/data/commons/2832282.jpeg",
+      "source_id": "commons:2832282",
+      "vehicle_group": "commons:2832282",
+      "label_basis": "visually released (no foot) or obscured in still image",
+      "truth": "none",
+      "predicted": null,
+      "probabilities": [
+        0.19441863894462585,
+        0.16073839366436005,
+        0.743715763092041,
+        0.8745904564857483
+      ]
+    }
+  ]
+}
