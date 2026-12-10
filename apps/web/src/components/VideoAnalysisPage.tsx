@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type DragEvent } from "react";
 import { CameraIcon, ChevronIcon, PlayIcon } from "@/components/Icons";
 import { ObjectDetectionView } from "@/components/ObjectDetectionView";
-import { PageHeader, SampleBadge } from "@/components/ui";
+import { PageHeader } from "@/components/ui";
 import { pedalSamples } from "@/lib/pedal";
 
 type UploadKind = "front" | "pedal";
@@ -84,7 +84,7 @@ export function VideoAnalysisPage() {
 
   return (
     <>
-      <PageHeader title="촬영 영상 분석" description="차량과 카메라의 자동 연동이 어려운 현재 단계에서는, 촬영한 전방·페달 영상을 직접 가져와 분석합니다." action={<SampleBadge />} />
+      <PageHeader title="촬영 영상 분석" description="차량과 카메라의 자동 연동이 어려운 현재 단계에서는, 촬영한 전방·페달 영상을 직접 가져와 분석합니다." />
 
       <section className="overflow-hidden rounded-[28px] bg-[linear-gradient(135deg,#10223f,#173f73_58%,#246ce2)] p-6 text-white shadow-[0_18px_44px_rgba(17,49,92,.2)] sm:p-8">
         <div className="flex flex-wrap items-end justify-between gap-5"><div><p className="text-[11px] font-bold tracking-[.14em] text-blue-200 uppercase">MVP · Upload-based analysis</p><h1 className="mt-2 text-2xl font-black sm:text-3xl">하드웨어 연동 대신, 촬영 영상을 가져옵니다</h1><p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/65">두 블랙박스에서 촬영한 파일을 직접 선택하면 전방 객체와 운전자의 발·페달 반응을 연결해 분석합니다.</p></div><button type="button" onClick={() => { setDemo(true); setFiles({ front: null, pedal: null }); setPreviews({ front: null, pedal: null }); setState("idle"); setProgress(0); }} className="rounded-xl bg-white px-4 py-3 text-xs font-extrabold text-brand">데모 영상으로 체험</button></div>

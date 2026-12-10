@@ -80,7 +80,8 @@ export function TimeChart({ dtMs, series, domain, ticks, height, title, ariaLabe
   const firstSecond = Math.ceil((0 - zeroMs) / 1000);
   const lastSecond = Math.floor((durationMs - zeroMs) / 1000);
   const seconds: number[] = [];
-  for (let second = firstSecond; second <= lastSecond; second += 1) seconds.push(second);
+  const secondStep = lastSecond - firstSecond > 10 ? 2 : 1;
+  for (let second = firstSecond; second <= lastSecond; second += secondStep) seconds.push(second);
 
   return (
     <div ref={ref}>

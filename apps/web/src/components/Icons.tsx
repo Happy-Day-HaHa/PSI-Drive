@@ -85,6 +85,13 @@ export const BatteryIcon = (p: P) => (
     <path d="M21 10v4M7 10v4M11 10v4M15 10v4" />
   </Icon>
 );
+export const SensorIcon = (p: P) => (
+  <Icon {...p}>
+    <path d="M4 17a8 8 0 0 1 16 0" />
+    <path d="M12 17 16 11" />
+    <circle cx="12" cy="17" r="1.5" fill="currentColor" />
+  </Icon>
+);
 
 export function PsiLogo({ size = "default" }: { size?: "default" | "large" }) {
   return (
