@@ -20,13 +20,12 @@ export function PanelHeader({ title, description, action }: { title: string; des
   );
 }
 
-export function PageHeader({ title, description, action }: { title: string; description: string; action?: ReactNode }) {
+export function PageHeader({ title, description, action }: { title: string; description?: string; action?: ReactNode }) {
   return (
     <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 border-b border-line/80 pb-5">
       <div className="min-w-0">
-        <p className="mb-1.5 text-[11px] font-bold tracking-[0.16em] text-brand uppercase">PSI Studio</p>
         <h1 className="text-[25px] font-bold tracking-[-0.025em] sm:text-[28px]">{title}</h1>
-        <p className="mt-1.5 max-w-3xl text-[13px] leading-relaxed text-muted sm:text-sm">{description}</p>
+        {description && <p className="mt-1.5 max-w-3xl text-[13px] leading-relaxed text-muted sm:text-sm">{description}</p>}
       </div>
       {action}
     </div>
@@ -44,11 +43,5 @@ export function Stat({ label, value, unit, note, noteTone }: { label: string; va
       </dd>
       {note && <dd className={`mt-1 text-xs font-medium ${tone}`}>{note}</dd>}
     </div>
-  );
-}
-
-export function SampleBadge() {
-  return (
-    <span className="rounded border border-[#c8d9ef] bg-[#f3f7fd] px-2 py-0.5 text-xs font-semibold whitespace-nowrap text-brand">합성 검증 데이터</span>
   );
 }

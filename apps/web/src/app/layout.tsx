@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "PSI Studio",
-  description: "시간에 따른 페달 조작과 운전 습관을 편하게 돌아보는 서비스",
+  description: "주행 영상과 운전 습관을 확인하는 PSI Studio",
 };
 
 export const viewport: Viewport = {
